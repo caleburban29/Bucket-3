@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Bucket Bets — college basketball analytics, matchup projections, and model tracking.">
+  <title>Bucket Bets | College Basketball Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><div class="wrap topline-inner"><span>THE COLLEGE BASKETBALL DATA DESK</span><span id="updatedAt">DATA STATUS · DEMO DATA</span></div></div>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#"><span class="brand-mark">BB</span><span>BUCKET<span class="brand-accent"> BETS</span><small>NUMBERS OVER NOISE</small></span></a>
+      <nav><a href="#dashboard">Dashboard</a><a href="#matchups">Matchups</a><a href="#rankings">Rankings</a><a href="#tracker">Tracker</a></nav>
+      <a class="header-cta" href="#matchups">ANALYZE A GAME <span>↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> COLLEGE HOOPS INTELLIGENCE</div>
+        <h1>FIND THE EDGE.<br><em>PLAY THE NUMBERS.</em></h1>
+        <p>Efficiency ratings, matchup projections, and a transparent record of every model decision.</p>
+        <div class="hero-actions"><a class="button button-red" href="#matchups">BUILD A MATCHUP <span>→</span></a><a class="text-link" href="#rankings">Explore team ratings ↓</a></div>
+      </div>
+      <div class="hero-scoreboard"><div class="scoreboard-head"><span>MODEL SNAPSHOT</span><span class="tag">TORVIK-READY</span></div>
+        <div class="score-big"><strong id="teamCount">—</strong><span>TEAMS LOADED</span></div>
+        <div class="score-grid"><div><b id="topOffense">—</b><small>TOP OFFENSE</small></div><div><b id="topDefense">—</b><small>TOP DEFENSE</small></div></div>
+        <div class="scoreboard-foot">Ratings refresh target <b>EVERY 12 HOURS</b></div>
+      </div>
+    </section>
+
+    <section class="ticker"><div class="wrap ticker-inner"><b>BUCKET BOARD</b><span>OFFENSE</span><span>DEFENSE</span><span>TEMPO</span><span>SPREADS</span><span>TOTALS</span><span>MONEYLINES</span></div></section>
+
+    <section id="dashboard" class="wrap section">
+      <div class="section-heading"><div><div class="eyebrow">AT A GLANCE</div><h2>THE DAILY BOARD</h2></div><span class="section-note">Live feed activates when a permitted Torvik export is configured.</span></div>
+      <div class="stat-cards">
+        <article class="stat-card"><span>MODEL RECORD</span><strong id="record">—</strong><small>Settled picks</small></article>
+        <article class="stat-card"><span>WIN RATE</span><strong id="winRate">—</strong><small>Against tracked market</small></article>
+        <article class="stat-card"><span>NET UNITS</span><strong id="units">—</strong><small>Flat 1-unit tracking</small></article>
+        <article class="stat-card"><span>OPEN PLAYS</span><strong id="openPlays">0</strong><small>Manually logged picks</small></article>
+      </div>
+    </section>
+
+    <section id="matchups" class="wrap section matchup-section">
+      <div class="section-heading"><div><div class="eyebrow">PROJECTION LAB</div><h2>MATCHUP ANALYZER</h2></div><span class="section-note">Enter market lines to calculate model edges.</span></div>
+      <div class="analyzer">
+        <div class="analyzer-controls">
+          <label>TEAM 1<select id="teamA"></select></label><label>TEAM 2<select id="teamB"></select></label>
+          <label>MARKET SPREAD <input id="marketSpread" type="number" step=".5" placeholder="e.g. -4.5 (Team 1)"></label>
+          <label>MARKET TOTAL <input id="marketTotal" type="number" step=".5" placeholder="e.g. 145.5"></label>
+          <button class="button button-red" id="analyzeBtn">RUN PROJECTION →</button>
+        </div>
+        <div class="projection-results" id="projectionResults"><div class="empty-state"><span>◎</span><b>YOUR NEXT EDGE STARTS HERE</b><p>Select two teams and enter the market spread and total.</p></div></div>
+      </div>
+      <p class="fine-print">Baseline estimates use adjusted efficiencies and tempo. They are not calibrated forecasts. Home court, injuries, line movement, schedule context, and market pricing are not yet modeled.</p>
+    </section>
+
+    <section id="rankings" class="wrap section">
+      <div class="section-heading"><div><div class="eyebrow">POWER INDEX</div><h2>TEAM RANKINGS</h2></div><input class="search" id="teamSearch" placeholder="Search teams…"></div>
+      <div class="table-wrap"><table><thead><tr><th>RANK</th><th>TEAM</th><th>CONF.</th><th>ADJ. OFF</th><th>ADJ. DEF</th><th>ADJ. TEMPO</th><th>BARTHAG</th></tr></thead><tbody id="rankingsBody"></tbody></table></div>
+      <div class="table-foot"><span id="rankCount">0 teams</span><span>Sort-ready ratings · Torvik data adapter</span></div>
+    </section>
+
+    <section id="tracker" class="wrap section tracker-section">
+      <div class="section-heading"><div><div class="eyebrow">ACCOUNTABILITY</div><h2>MODEL TRACKER</h2></div><span class="section-note">A record is only useful when every pick is logged.</span></div>
+      <div class="tracker-grid"><div class="tracker-intro"><h3>TRACK THE PROCESS.<br><em>NOT THE HYPE.</em></h3><p>Log picks and results to build a transparent performance history. This starter stores picks in your browser; connect a database before using multiple devices.</p><button class="button button-dark" id="addPickBtn">＋ LOG A PICK</button></div><div class="pick-table-wrap"><table><thead><tr><th>DATE</th><th>PLAY</th><th>MARKET</th><th>RESULT</th></tr></thead><tbody id="picksBody"><tr><td colspan="4" class="muted-cell">No picks logged yet.</td></tr></tbody></table></div></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark">BB</span><span>BUCKET<span class="brand-accent"> BETS</span><small>NUMBERS OVER NOISE</small></span></a><p>Independent analytics. Transparent tracking. Bet responsibly.</p><span>© <span id="year"></span> BUCKET BETS</span></div></footer>
+  <dialog id="pickDialog"><form method="dialog" id="pickForm"><div class="dialog-head"><h3>LOG A PICK</h3><button class="close" aria-label="Close">×</button></div><label>PLAY<input id="pickText" required placeholder="e.g. Kansas / Baylor Over 148.5"></label><label>MARKET<select id="pickMarket"><option>Over/Under</option><option>Spread</option><option>Moneyline</option></select></label><label>RESULT<select id="pickResult"><option value="Open">Open</option><option value="Win">Win</option><option value="Loss">Loss</option><option value="Push">Push</option></select></label><button class="button button-red" type="submit">SAVE PICK</button></form></dialog>
+  <script src="app.js"></script>
+</body>
+</html>

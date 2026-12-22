@@ -1,0 +1,86 @@
+{
+  "updated_at": "DEMO DATA \u2014 replace via permitted Torvik export",
+  "source": "demo",
+  "teams": [
+    {
+      "team": "Houston",
+      "conf": "Big 12",
+      "adj_o": 124.8,
+      "adj_d": 89.7,
+      "adj_t": 65.1,
+      "barthag": 0.982
+    },
+    {
+      "team": "Duke",
+      "conf": "ACC",
+      "adj_o": 127.1,
+      "adj_d": 94.2,
+      "adj_t": 69.0,
+      "barthag": 0.975
+    },
+    {
+      "team": "Auburn",
+      "conf": "SEC",
+      "adj_o": 126.0,
+      "adj_d": 96.0,
+      "adj_t": 70.1,
+      "barthag": 0.97
+    },
+    {
+      "team": "Iowa State",
+      "conf": "Big 12",
+      "adj_o": 119.2,
+      "adj_d": 88.9,
+      "adj_t": 66.8,
+      "barthag": 0.968
+    },
+    {
+      "team": "Tennessee",
+      "conf": "SEC",
+      "adj_o": 117.4,
+      "adj_d": 91.2,
+      "adj_t": 64.7,
+      "barthag": 0.956
+    },
+    {
+      "team": "Kansas",
+      "conf": "Big 12",
+      "adj_o": 121.0,
+      "adj_d": 96.8,
+      "adj_t": 68.2,
+      "barthag": 0.95
+    },
+    {
+      "team": "Purdue",
+      "conf": "Big Ten",
+      "adj_o": 125.2,
+      "adj_d": 99.3,
+      "adj_t": 67.1,
+      "barthag": 0.948
+    },
+    {
+      "team": "Gonzaga",
+      "conf": "WCC",
+      "adj_o": 124.0,
+      "adj_d": 98.1,
+      "adj_t": 72.0,
+      "barthag": 0.945
+    },
+    {
+      "team": "Michigan State",
+      "conf": "Big Ten",
+      "adj_o": 119.7,
+      "adj_d": 94.0,
+      "adj_t": 67.0,
+      "barthag": 0.94
+    },
+    {
+      "team": "Baylor",
+      "conf": "Big 12",
+      "adj_o": 123.2,
+      "adj_d": 101.1,
+      "adj_t": 70.5,
+      "barthag": 0.931
+    }
+  ]
+}
