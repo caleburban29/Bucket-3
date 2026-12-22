@@ -1,34 +1,65 @@
 
-name: Refresh Bucket Bets Data
+import csv
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
 
-'on':
-  workflow_dispatch:
-  schedule:
-    - cron: '0 */12 * * *'
+csv_path = Path("data/torvik.csv")
+output_path = Path("data/teams.json")
 
-permissions:
-  contents: write
+if not csv_path.exists():
+    sys.exit("Missing data/torvik.csv. Upload the Torvik CSV first.")
 
-jobs:
-  refresh:
-    runs-on: ubuntu-latest
+teams = []
 
-    steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
+with csv_path.open("r", encoding="utf-8-sig", newline="") as file:
+    reader = csv.reader(file)
+    headers = next(reader)
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
+    # Explicit positions avoid duplicate-header problems.
+    columns = {
+        "rank": headers.index("rank"),
+        "team": headers.index("team"),
+        "conf": headers.index("conf"),
+        "record": headers.index("record"),
+        "adjoe": headers.index("adjoe"),
+        "adjde": headers.index("adjde"),
+        "barthag": headers.index("barthag"),
+        "adjt": headers.index("adjt"),
+    }
 
-      - name: Refresh Torvik data
-        env:
-          TORVIK_CSV_URL: ${{ secrets.TORVIK_CSV_URL }}
-        run: python scripts/refresh_data.py
+    for row in reader:
+        try:
+            teams.append({
+                "team": row[columns["team"]].strip(),
+                "conf": row[columns["conf"]].strip(),
+                "record": row[columns["record"]].strip(),
+                "rank": int(float(row[columns["rank"]])),
+                "adj_o": float(row[columns["adjoe"]]),
+                "adj_d": float(row[columns["adjde"]]),
+                "adj_t": float(row[columns["adjt"]]),
+                "adj_em": round(
+                    float(row[columns["adjoe"]]) -
+                    float(row[columns["adjde"]]), 3
+                ),
+                "barthag": float(row[columns["barthag"]])
+            })
+        except (ValueError, IndexError, KeyError):
+            continue
 
-      - name: Save updated data
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: 'Automated Torvik data refresh'
-          file_pattern: data/teams.json
+if len(teams) < 100:
+    sys.exit(f"Only {len(teams)} teams imported. Check the CSV.")
+
+output = {
+    "source": "Bart Torvik",
+    "updated_at": datetime.now(timezone.utc).isoformat(),
+    "teams": teams
+}
+
+output_path.parent.mkdir(exist_ok=True)
+
+with output_path.open("w", encoding="utf-8") as file:
+    json.dump(output, file, indent=2)
+
+print(f"Successfully imported {len(teams)} teams.")
