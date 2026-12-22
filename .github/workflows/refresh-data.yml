@@ -5,6 +5,8 @@ name: Refresh Bucket Bets Data
   push:
     paths:
       - 'data/torvik.csv'
+      - 'scripts/refresh_data.py'
+      - '.github/workflows/refresh-data.yml'
 
 permissions:
   contents: write
