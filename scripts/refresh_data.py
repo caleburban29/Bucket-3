@@ -16,11 +16,11 @@ def read_table(path):
         sample = file.read(8192)
         file.seek(0)
         try:
-            dialect = csv.Sniffer().sniff(sample, delimiters=",\\t;|")
+            dialect = csv.Sniffer().sniff(sample, delimiters=",\t;|")
         except csv.Error:
             first = sample.splitlines()[0] if sample else ""
-            delimiter = "\\t" if "\\t" in first else ("|" if "|" in first else ",")
-            dialect = csv.excel_tab if delimiter == "\\t" else csv.excel
+            delimiter = "\t" if "\t" in first else ("|" if "|" in first else ",")
+            dialect = csv.excel_tab if delimiter == "\t" else csv.excel
             dialect.delimiter = delimiter
         reader = csv.reader(file, dialect)
         headers = [header.strip() for header in next(reader)]
