@@ -30,6 +30,7 @@ async function loadData(){
     document.getElementById('updatedAt').textContent='DATA STATUS · DEMO DATA';
   }
   render();
+  if(typeof bbRender==='function'){bbRender();bbDatabase();}
 }
 function render(){
   const ranked=sortedTeams();
