@@ -35,4 +35,11 @@ jobs:
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'Update Bucket Bets team ratings'
-          file_pattern: data/teams.json data/torvik_four_factors.csv
+          file_pattern: data/teams.json
+
+      - name: Save downloaded four-factors source file
+        if: hashFiles('data/torvik_four_factors.csv') != ''
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'Save Torvik four-factors source data'
+          file_pattern: data/torvik_four_factors.csv
