@@ -86,3 +86,35 @@ document.getElementById('addPickBtn').addEventListener('click',()=>document.getE
 document.getElementById('pickForm').addEventListener('submit',e=>{e.preventDefault();picks.push({id:crypto.randomUUID(),date:new Date().toLocaleDateString(),play:document.getElementById('pickText').value,market:document.getElementById('pickMarket').value,result:document.getElementById('pickResult').value});savePicks();document.getElementById('pickDialog').close();e.target.reset();});
 document.getElementById('year').textContent=new Date().getFullYear();
 loadData();
+
+/* ESPN game board and archive */
+let bbGames=[];
+const bbNorm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
+function bbRating(name){let n=bbNorm(name);return teams.find(t=>bbNorm(t.team)===n)||teams.find(t=>n.includes(bbNorm(t.team))||bbNorm(t.team).includes(n));}
+function bbProj(g){let a=bbRating(g.away?.name),h=bbRating(g.home?.name);if(!a||!h)return null;let p=(Number(a.adj_t)+Number(h.adj_t))/2,x=((Number(a.adj_o)+Number(h.adj_d))/2)*p/100,y=((Number(h.adj_o)+Number(a.adj_d))/2)*p/100;return {away:x,home:y,total:x+y};}
+function bbDate(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');}
+function bbTime(s){if(!s)return 'TBD';let d=new Date(s);return isNaN(d)?'TBD':new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',hour:'numeric',minute:'2-digit'}).format(d);}
+function bbRender(){
+ let date=document.getElementById('boardDate').value,list=bbGames.filter(g=>(g.date||'').slice(0,10)===date).sort((a,b)=>(a.date||'').localeCompare(b.date||'')),host=document.getElementById('dailyGames');
+ document.getElementById('gamesStatus').textContent=list.length+' games listed · '+date;
+ document.getElementById('oddsStatus').textContent='DraftKings lines available for '+list.filter(g=>g.odds?.available).length+' of '+list.length;
+ if(!list.length){host.innerHTML='<div class="empty-state board-empty"><b>NO ESPN GAMES FOUND FOR THIS DATE</b><p>Choose another date or wait for the next refresh.</p></div>';return;}
+ host.innerHTML=list.map(g=>{let p=bbProj(g),o=g.odds||{},a=g.away||{},h=g.home||{},s=g.status?.state||'pre',status=s==='post'?'FINAL':s==='in'?(g.status?.detail||'LIVE'):(g.status?.detail||bbTime(g.date)),logo=t=>t.logo?'<img class="team-logo" src="'+esc(t.logo)+'" alt="" loading="lazy">':'';
+ return '<article class="game-card"><div class="game-card-top"><span>'+esc(g.short_name||g.name||'College Basketball')+'</span><span class="game-state '+(s==='in'?'is-live':'')+'">'+esc(status)+'</span></div><div class="game-card-main"><div class="game-team">'+logo(a)+'<b>'+esc(a.name)+'</b><strong>'+esc(a.score??'')+'</strong></div><div class="game-team">'+logo(h)+'<b>'+esc(h.name)+'</b><strong>'+esc(h.score??'')+'</strong></div></div><div class="game-card-bottom"><div><small>TIP · '+esc(bbTime(g.date))+'</small><small>MODEL · '+(p?Math.round(p.away)+' – '+Math.round(p.home):'Ratings n/a')+'</small></div><div class="market-lines"><span><small>SPREAD</small><b>'+esc(o.available?(o.spread_details||o.home_spread):'—')+'</b></span><span><small>TOTAL</small><b>'+esc(o.available?(o.total??'—'):'—')+'</b></span><span><small>ML A/H</small><b>'+esc(o.available?((o.away_moneyline||'')+' / '+(o.home_moneyline||'')):'—')+'</b></span></div></div></article>';}).join('');
+}
+function bbDatabase(){
+ let q=document.getElementById('gameSearch').value.toLowerCase(),list=bbGames.filter(g=>((g.away?.name||'')+' '+(g.home?.name||'')).toLowerCase().includes(q)).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+ document.getElementById('databaseCount').textContent=list.length+' games shown · '+bbGames.length+' total archived';
+ document.getElementById('gamesDatabaseBody').innerHTML=list.slice(0,500).map(g=>{let p=bbProj(g),o=g.odds||{},s=g.status?.state||'pre';return '<tr><td>'+esc((g.date||'').slice(0,10))+'</td><td class="team-name">'+esc(g.away?.name)+'</td><td class="team-name">'+esc(g.home?.name)+'</td><td>'+esc(bbTime(g.date))+'</td><td>'+(s==='post'?'Final':s==='in'?'Live':'Scheduled')+'</td><td>'+(o.available?esc(o.spread_details||o.home_spread):'—')+'</td><td>'+(o.available&&o.total!=null?esc(o.total):'—')+'</td><td>'+(p?p.total.toFixed(1):'—')+'</td><td>'+(s==='post'?esc((g.away?.score??'—')+' – '+(g.home?.score??'—')):'—')+'</td></tr>';}).join('')||'<tr><td colspan="9" class="muted-cell">No games match your search.</td></tr>';
+}
+async function bbLoad(){
+ try{let r=await fetch('data/games.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('missing');let j=await r.json();bbGames=Array.isArray(j.games)?j.games:[];document.getElementById('gamesStatus').textContent='ESPN feed updated '+(j.updated_at||'recently');}
+ catch(e){bbGames=[];document.getElementById('gamesStatus').textContent='ESPN feed has not published yet';}
+ bbRender();bbDatabase();
+}
+document.getElementById('boardDate').value=bbDate();
+document.getElementById('boardDate').addEventListener('change',bbRender);
+document.getElementById('prevDay').addEventListener('click',()=>{let d=new Date(document.getElementById('boardDate').value+'T12:00:00');d.setDate(d.getDate()-1);document.getElementById('boardDate').value=bbDate(d);bbRender();});
+document.getElementById('nextDay').addEventListener('click',()=>{let d=new Date(document.getElementById('boardDate').value+'T12:00:00');d.setDate(d.getDate()+1);document.getElementById('boardDate').value=bbDate(d);bbRender();});
+document.getElementById('gameSearch').addEventListener('input',bbDatabase);
+bbLoad();
