@@ -27,7 +27,7 @@ def ml(x):
 def parse(x):
  if not isinstance(x,dict):return None
  n=pname(x)
- if n and "draftkings" not in n.lower().replace(" ",""):return None
+ if "draftkings" not in n.lower().replace(" ",""):return None
  h=x.get("homeTeamOdds") or x.get("home_team_odds") or {};a=x.get("awayTeamOdds") or x.get("away_team_odds") or {}
  return {"provider":"DraftKings","available":True,"spread_details":x.get("details") or x.get("spreadDetails"),"home_spread":val(x.get("spread")),"total":val(x.get("overUnder",x.get("over_under"))),"over_odds":x.get("overOdds",x.get("over_odds")),"under_odds":x.get("underOdds",x.get("under_odds")),"home_moneyline":ml(h),"away_moneyline":ml(a)}
 def getodds(eid,cid,embedded):
