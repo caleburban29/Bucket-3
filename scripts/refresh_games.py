@@ -71,9 +71,17 @@ def main():
   rating_rows=json.load(open("data/teams.json",encoding="utf-8")).get("teams",[])
  except Exception:rating_rows=[]
  def norm(s):return "".join(ch.lower() for ch in str(s or "") if ch.isalnum())
+ aliases={
+  "omahamavericks":"Nebraska Omaha",
+  "mcneesecowboys":"McNeese St.",
+  "olemissrebels":"Mississippi",
+  "longislanduniversitysharks":"LIU",
+  "san diegostateaztecs":"San Diego St.",
+  "calstatebakersfieldroadrunners":"Cal St. Bakersfield",
+ }
  def rating(name):
-  n=norm(name)
-  return next((t for t in rating_rows if norm(t.get("team"))==n),None) or next((t for t in rating_rows if n and (n in norm(t.get("team")) or norm(t.get("team")) in n)),None)
+  n=norm(aliases.get(norm(name),name))
+  return next((t for t in rating_rows if norm(t.get("team"))==n),None) or next((t for t in rating_rows if n and len(norm(t.get("team")))>=6 and (n in norm(t.get("team")) or norm(t.get("team")) in n)),None)
  def projection(a,h):
   ra,rh=rating(a.get("name")),rating(h.get("name"))
   if not ra or not rh:return None
@@ -87,6 +95,8 @@ def main():
   if not cs:continue
   c=cs[0];cid=str(c.get("id") or eid);a=team(c,"away");h=team(c,"home")
   if a["name"]=="Unknown" or h["name"]=="Unknown":continue
+  if not rating(a["name"]) or not rating(h["name"]):
+   print("Skipping non-Division-I or unmatched team:",a["name"],"at",h["name"]);continue
   st=e.get("status") or {};typ=st.get("type") or {};state=typ.get("state") or "pre";o=getodds(eid,cid,c.get("odds",[]));oldg=prior.get(eid,{});now=datetime.now(timezone.utc).isoformat()
   model=projection(a,h)
   first=oldg.get("first_snapshot") or {"captured_at":now,"is_pregame":state=="pre","odds":o,"model_projection":model,"away":a,"home":h}
