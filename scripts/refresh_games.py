@@ -72,16 +72,64 @@ def main():
  except Exception:rating_rows=[]
  def norm(s):return "".join(ch.lower() for ch in str(s or "") if ch.isalnum())
  aliases={
+  "miamihurricanes":"Miami FL",
+  "miamiohredhawks":"Miami OH",
+  "lsuneworleansprivateers":"New Orleans",
+  "appstatemountaineers":"Appalachian St.",
+  "gramblingtigers":"Grambling St.",
+  "floridainternationalpanthers":"FIU",
+  "kansascityroos":"UMKC",
+  "loyolamarylandgreyhounds":"Loyola MD",
   "omahamavericks":"Nebraska Omaha",
+  "selouisianalions":"Southeastern Louisiana",
   "mcneesecowboys":"McNeese St.",
-  "olemissrebels":"Mississippi",
-  "longislanduniversitysharks":"LIU",
-  "san diegostateaztecs":"San Diego St.",
+  "southcarolinaupspartans":"USC Upstate",
+  "calstatefullertontitans":"Cal St. Fullerton",
   "calstatebakersfieldroadrunners":"Cal St. Bakersfield",
+  "longislanduniversitysharks":"LIU",
+  "san josestate spartans":"San Jose St.",
+  "uconnhuskies":"Connecticut",
+  "boisestatebroncos":"Boise St.",
+  "oregonstatebeavers":"Oregon St.",
+  "iowastatecyclones":"Iowa St.",
+  "utahstateaggies":"Utah St.",
+  "newmexicostateaggies":"New Mexico St.",
+  "texasamcorpuschristiislanders":"Texas A&M Corpus Chris",
+  "floridastateseminoles":"Florida St.",
+  "indianastatesycamores":"Indiana St.",
+  "georgiastatepanthers":"Georgia St.",
+  "northdakotastatebison":"North Dakota St.",
+  "washingtonstatecougars":"Washington St.",
+  "michiganstatespartans":"Michigan St.",
+  "ohiostatebuckeyes":"Ohio St.",
+  "pennstatenittanylions":"Penn St.",
+  "jacksonvillestategamecocks":"Jacksonville St.",
+  "wichitastateshockers":"Wichita St.",
+  "kansasstatewildcats":"Kansas St.",
+  "southdakotastatejackrabbits":"South Dakota St.",
+  "illinoisstateredbirds":"Illinois St.",
+  "mississippivalleystatedeltadevils":"Mississippi Valley St.",
+  "longbeachstatebeach":"Long Beach St.",
+  "sacramentostatehornets":"Sacramento St.",
+  "alabamastatehornets":"Alabama St.",
+  "arizonastatesundevils":"Arizona St.",
+  "utmartinskyhawks":"Tennessee Martin",
+  "olemissrebels":"Mississippi",
+  "lsutigers":"LSU",
+  "texasamaggies":"Texas A&M",
+  "ucfknights":"UCF",
+  "byucougars":"BYU",
+  "smumustangs":"SMU",
+  "tcuhornedfrogs":"TCU",
+  "vcurams":"VCU",
  }
  def rating(name):
   n=norm(aliases.get(norm(name),name))
-  return next((t for t in rating_rows if norm(t.get("team"))==n),None) or next((t for t in rating_rows if n and len(norm(t.get("team")))>=6 and (n in norm(t.get("team")) or norm(t.get("team")) in n)),None)
+  exact=next((t for t in rating_rows if norm(t.get("team"))==n),None)
+  if exact:return exact
+  # ESPN commonly appends mascots; choose the longest matching Torvik team prefix.
+  matches=[t for t in rating_rows if len(norm(t.get("team")))>=4 and n.startswith(norm(t.get("team")))]
+  return max(matches,key=lambda t:len(norm(t.get("team"))),default=None)
  def projection(a,h):
   ra,rh=rating(a.get("name")),rating(h.get("name"))
   if not ra or not rh:return None
