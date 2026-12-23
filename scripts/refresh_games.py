@@ -122,6 +122,10 @@ def main():
   "smumustangs":"SMU",
   "tcuhornedfrogs":"TCU",
   "vcurams":"VCU",
+  "iuindianapolisjaguars":"IU Indy",
+  "sanjosestatespartans":"San Jose St.",
+  "usctrojans":"USC",
+  "calstatenorthridgematadors":"Cal St. Northridge",
  }
  def rating(name):
   n=norm(aliases.get(norm(name),name))
