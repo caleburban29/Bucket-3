@@ -90,10 +90,10 @@ if len(teams) < 100:
 
 # Four-factor fields are optional until Torvik publishes the current-season file.
 factor_fields = {
-    "orb_pct": ["or_percent", "oreb_pct", "orb_pct", "orb", "oreb"],
-    "drb_pct": ["dr_percent", "dreb_pct", "drb_pct", "drb", "dreb"],
+    "orb_pct": ["or_percent", "oreb_pct", "orb_pct", "orb", "oreb", "or"],
+    "drb_pct": ["dr_percent", "dreb_pct", "drb_pct", "drb", "dreb", "dr"],
     "tov_pct": ["to_percent", "tov_pct", "tor", "tov", "to"],
-    "tov_pct_def": ["to_percent_def", "tov_pct_def", "tor_def", "tord", "to_def", "forced_tov_pct"],
+    "tov_pct_def": ["to_percent_def", "tov_pct_def", "tor_def", "tord", "to_def", "todef", "forced_tov_pct"],
     "ftr": ["ftr", "ft_rate", "ftr_pct", "free_throw_rate"],
     "ftr_def": ["ftr_def", "ft_rate_def", "ftrd", "free_throw_rate_allowed"],
 }
