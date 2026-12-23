@@ -1,7 +1,9 @@
 {
-  "source": "Bart Torvik (manual CSV upload)",
-  "updated_at": "2026-12-22T21:38:42.179154+00:00",
+  "source": "Bart Torvik team results + four factors",
+  "updated_at": "2026-12-23T02:30:22.634526+00:00",
   "team_count": 365,
+  "four_factors_status": "parse_error",
+  "four_factors_team_count": 0,
   "teams": [
     {
       "team": "Illinois",
@@ -12,7 +14,14 @@
       "adj_d": 97.54248028355767,
       "adj_t": 76.0090721455371,
       "adj_em": 35.929,
-      "barthag": 0.9735670926042214
+      "barthag": 0.9735670926042214,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Houston",
@@ -23,7 +32,14 @@
       "adj_d": 92.00517699653368,
       "adj_t": 65.95155903408227,
       "adj_em": 31.831,
-      "barthag": 0.9682263690713125
+      "barthag": 0.9682263690713125,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Kansas",
@@ -34,7 +50,14 @@
       "adj_d": 93.79263073128553,
       "adj_t": 72.95848424772386,
       "adj_em": 29.701,
-      "barthag": 0.9594432052022766
+      "barthag": 0.9594432052022766,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Duke",
@@ -45,7 +68,14 @@
       "adj_d": 91.97817502677808,
       "adj_t": 70.1528678383078,
       "adj_em": 28.496,
-      "barthag": 0.9570441918879932
+      "barthag": 0.9570441918879932,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Arizona",
@@ -56,7 +86,14 @@
       "adj_d": 95.38638938640979,
       "adj_t": 72.0076399009839,
       "adj_em": 29.07,
-      "barthag": 0.9551805490844184
+      "barthag": 0.9551805490844184,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Virginia",
@@ -67,7 +104,14 @@
       "adj_d": 94.02768765135693,
       "adj_t": 69.52055401605408,
       "adj_em": 28.101,
-      "barthag": 0.9528946315272597
+      "barthag": 0.9528946315272597,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Vanderbilt",
@@ -78,7 +122,14 @@
       "adj_d": 94.28473735433525,
       "adj_t": 70.08441793447864,
       "adj_em": 27.027,
-      "barthag": 0.9477732938549437
+      "barthag": 0.9477732938549437,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Miami FL",
@@ -89,7 +140,14 @@
       "adj_d": 95.21008359984012,
       "adj_t": 70.34712338250478,
       "adj_em": 26.714,
-      "barthag": 0.9450115423321322
+      "barthag": 0.9450115423321322,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Indiana",
@@ -100,7 +158,14 @@
       "adj_d": 98.44487496330248,
       "adj_t": 68.4990243943334,
       "adj_em": 27.312,
-      "barthag": 0.9435244287530803
+      "barthag": 0.9435244287530803,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Marquette",
@@ -111,7 +176,14 @@
       "adj_d": 92.18655285616124,
       "adj_t": 65.7068486067734,
       "adj_em": 24.798,
-      "barthag": 0.9393262578685374
+      "barthag": 0.9393262578685374,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Florida",
@@ -122,7 +194,14 @@
       "adj_d": 99.52592957911006,
       "adj_t": 66.61647925789536,
       "adj_em": 26.722,
-      "barthag": 0.9390608812813153
+      "barthag": 0.9390608812813153,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "St. John's",
@@ -133,7 +212,14 @@
       "adj_d": 95.43111119696269,
       "adj_t": 72.11842297946987,
       "adj_em": 25.439,
-      "barthag": 0.93805376895998
+      "barthag": 0.93805376895998,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Texas",
@@ -144,7 +230,14 @@
       "adj_d": 96.2456232143819,
       "adj_t": 70.68435160944813,
       "adj_em": 25.223,
-      "barthag": 0.9356373177705464
+      "barthag": 0.9356373177705464,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UCLA",
@@ -155,7 +248,14 @@
       "adj_d": 97.87317102258899,
       "adj_t": 68.31867327388987,
       "adj_em": 25.487,
-      "barthag": 0.9347142594278369
+      "barthag": 0.9347142594278369,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Nebraska",
@@ -166,7 +266,14 @@
       "adj_d": 96.2858466740557,
       "adj_t": 68.50901575540408,
       "adj_em": 25.023,
-      "barthag": 0.9344259806092806
+      "barthag": 0.9344259806092806,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Gonzaga",
@@ -177,7 +284,14 @@
       "adj_d": 96.30900169303555,
       "adj_t": 70.13675089648143,
       "adj_em": 24.888,
-      "barthag": 0.9335986857395294
+      "barthag": 0.9335986857395294,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Iowa St.",
@@ -188,7 +302,14 @@
       "adj_d": 91.1255863647165,
       "adj_t": 67.96669208903867,
       "adj_em": 23.443,
-      "barthag": 0.9329405661117827
+      "barthag": 0.9329405661117827,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Connecticut",
@@ -199,7 +320,14 @@
       "adj_d": 96.61676404645209,
       "adj_t": 66.23820473310882,
       "adj_em": 24.62,
-      "barthag": 0.9315271064439832
+      "barthag": 0.9315271064439832,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Mississippi",
@@ -210,7 +338,14 @@
       "adj_d": 94.68114627334694,
       "adj_t": 68.63041343164849,
       "adj_em": 23.588,
-      "barthag": 0.9281171673111407
+      "barthag": 0.9281171673111407,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "West Virginia",
@@ -221,7 +356,14 @@
       "adj_d": 98.2297234587073,
       "adj_t": 64.6507736391849,
       "adj_em": 24.434,
-      "barthag": 0.9278786648770547
+      "barthag": 0.9278786648770547,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Michigan St.",
@@ -232,7 +374,14 @@
       "adj_d": 96.02411778493956,
       "adj_t": 68.70364761702865,
       "adj_em": 23.869,
-      "barthag": 0.9277787424495788
+      "barthag": 0.9277787424495788,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Texas Tech",
@@ -243,7 +392,14 @@
       "adj_d": 94.22163348609189,
       "adj_t": 65.01359721166197,
       "adj_em": 23.121,
-      "barthag": 0.9257846570921132
+      "barthag": 0.9257846570921132,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "LSU",
@@ -254,7 +410,14 @@
       "adj_d": 98.98194598615783,
       "adj_t": 71.06204239739968,
       "adj_em": 24.059,
-      "barthag": 0.9242949960031316
+      "barthag": 0.9242949960031316,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Utah St.",
@@ -265,7 +428,14 @@
       "adj_d": 99.70693782989022,
       "adj_t": 70.85765882659638,
       "adj_em": 23.543,
-      "barthag": 0.9196629515277243
+      "barthag": 0.9196629515277243,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "BYU",
@@ -276,7 +446,14 @@
       "adj_d": 98.61554083931856,
       "adj_t": 71.83408000462993,
       "adj_em": 22.74,
-      "barthag": 0.915772239118091
+      "barthag": 0.915772239118091,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Louisville",
@@ -287,7 +464,14 @@
       "adj_d": 97.86383114881093,
       "adj_t": 68.63637410838442,
       "adj_em": 22.201,
-      "barthag": 0.9130335055606178
+      "barthag": 0.9130335055606178,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "USC",
@@ -298,7 +482,14 @@
       "adj_d": 94.33176301944658,
       "adj_t": 72.07912756567782,
       "adj_em": 21.207,
-      "barthag": 0.9114986434982811
+      "barthag": 0.9114986434982811,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Tennessee",
@@ -309,7 +500,14 @@
       "adj_d": 96.92297498373497,
       "adj_t": 66.19142009020236,
       "adj_em": 20.752,
-      "barthag": 0.9030098460770687
+      "barthag": 0.9030098460770687,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Oklahoma St.",
@@ -320,7 +518,14 @@
       "adj_d": 100.06903896631732,
       "adj_t": 71.39445991966593,
       "adj_em": 20.769,
-      "barthag": 0.8974158859405406
+      "barthag": 0.8974158859405406,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cincinnati",
@@ -331,7 +536,14 @@
       "adj_d": 97.76325067499286,
       "adj_t": 68.62358080742756,
       "adj_em": 19.823,
-      "barthag": 0.8931358177630012
+      "barthag": 0.8931358177630012,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Michigan",
@@ -342,7 +554,14 @@
       "adj_d": 99.63057935982982,
       "adj_t": 74.95561949168034,
       "adj_em": 20.092,
-      "barthag": 0.8921217267896254
+      "barthag": 0.8921217267896254,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Auburn",
@@ -353,7 +572,14 @@
       "adj_d": 98.545132699992,
       "adj_t": 68.06258865209081,
       "adj_em": 19.763,
-      "barthag": 0.8910924317450338
+      "barthag": 0.8910924317450338,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Baylor",
@@ -364,7 +590,14 @@
       "adj_d": 98.779102611548,
       "adj_t": 69.5407161698592,
       "adj_em": 19.005,
-      "barthag": 0.8832519270955839
+      "barthag": 0.8832519270955839,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Texas A&M",
@@ -375,7 +608,14 @@
       "adj_d": 99.45267076685478,
       "adj_t": 75.8669276754145,
       "adj_em": 18.919,
-      "barthag": 0.8810774212772604
+      "barthag": 0.8810774212772604,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Alabama",
@@ -386,7 +626,14 @@
       "adj_d": 102.72728143580358,
       "adj_t": 74.05622311171338,
       "adj_em": 19.421,
-      "barthag": 0.8798780970212514
+      "barthag": 0.8798780970212514,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Ohio St.",
@@ -397,7 +644,14 @@
       "adj_d": 102.84326953515841,
       "adj_t": 68.59861684785452,
       "adj_em": 19.19,
-      "barthag": 0.877338359793769
+      "barthag": 0.877338359793769,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Arkansas",
@@ -408,7 +662,14 @@
       "adj_d": 101.03592572510732,
       "adj_t": 67.57203403906375,
       "adj_em": 18.768,
-      "barthag": 0.876461984062532
+      "barthag": 0.876461984062532,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Creighton",
@@ -419,7 +680,14 @@
       "adj_d": 100.95005815898793,
       "adj_t": 70.91994797765754,
       "adj_em": 18.585,
-      "barthag": 0.8747112769449287
+      "barthag": 0.8747112769449287,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Iowa",
@@ -430,7 +698,14 @@
       "adj_d": 102.66736145090202,
       "adj_t": 61.149247613787324,
       "adj_em": 18.871,
-      "barthag": 0.8744049780986238
+      "barthag": 0.8744049780986238,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "San Diego St.",
@@ -441,7 +716,14 @@
       "adj_d": 98.9702066267923,
       "adj_t": 69.13685272483065,
       "adj_em": 18.03,
-      "barthag": 0.8726480861921438
+      "barthag": 0.8726480861921438,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Virginia Tech",
@@ -452,7 +734,14 @@
       "adj_d": 100.31289104837104,
       "adj_t": 68.30960996469643,
       "adj_em": 18.241,
-      "barthag": 0.8722896813679906
+      "barthag": 0.8722896813679906,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "N.C. State",
@@ -463,7 +752,14 @@
       "adj_d": 105.53351656911437,
       "adj_t": 65.72347723540808,
       "adj_em": 18.976,
-      "barthag": 0.8700699738271687
+      "barthag": 0.8700699738271687,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "TCU",
@@ -474,7 +770,14 @@
       "adj_d": 100.08446215630804,
       "adj_t": 68.74133145654888,
       "adj_em": 17.911,
-      "barthag": 0.8691303594478745
+      "barthag": 0.8691303594478745,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Kentucky",
@@ -485,7 +788,14 @@
       "adj_d": 102.19476998028085,
       "adj_t": 66.97866444276382,
       "adj_em": 18.289,
-      "barthag": 0.8691302017851923
+      "barthag": 0.8691302017851923,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Purdue",
@@ -496,7 +806,14 @@
       "adj_d": 101.77836373160434,
       "adj_t": 63.19302696730059,
       "adj_em": 17.829,
-      "barthag": 0.8648594372357323
+      "barthag": 0.8648594372357323,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Syracuse",
@@ -507,7 +824,14 @@
       "adj_d": 99.80248658066037,
       "adj_t": 68.72193645906906,
       "adj_em": 16.337,
-      "barthag": 0.8511132464460537
+      "barthag": 0.8511132464460537,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Murray St.",
@@ -518,7 +842,14 @@
       "adj_d": 100.88333156696017,
       "adj_t": 73.30625982831661,
       "adj_em": 15.515,
-      "barthag": 0.8382302340697736
+      "barthag": 0.8382302340697736,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Carolina",
@@ -529,7 +860,14 @@
       "adj_d": 99.3417707324,
       "adj_t": 72.03674585625242,
       "adj_em": 15.225,
-      "barthag": 0.8375069255658791
+      "barthag": 0.8375069255658791,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Georgia",
@@ -540,7 +878,14 @@
       "adj_d": 101.97227713260548,
       "adj_t": 68.57331519898918,
       "adj_em": 15.586,
-      "barthag": 0.836944629149393
+      "barthag": 0.836944629149393,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Missouri",
@@ -551,7 +896,14 @@
       "adj_d": 102.25051150406645,
       "adj_t": 67.98839779385465,
       "adj_em": 15.402,
-      "barthag": 0.8338989475091608
+      "barthag": 0.8338989475091608,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Seton Hall",
@@ -562,7 +914,14 @@
       "adj_d": 95.66990557729,
       "adj_t": 66.25309491379262,
       "adj_em": 14.401,
-      "barthag": 0.8337622562504602
+      "barthag": 0.8337622562504602,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Grand Canyon",
@@ -573,7 +932,14 @@
       "adj_d": 99.74551838685505,
       "adj_t": 71.85461471450388,
       "adj_em": 14.934,
-      "barthag": 0.8326467673076077
+      "barthag": 0.8326467673076077,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Xavier",
@@ -584,7 +950,14 @@
       "adj_d": 99.3721561993923,
       "adj_t": 73.3070142697707,
       "adj_em": 14.807,
-      "barthag": 0.8316439182303582
+      "barthag": 0.8316439182303582,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Mississippi St.",
@@ -595,7 +968,14 @@
       "adj_d": 101.56644478008407,
       "adj_t": 68.26912336073923,
       "adj_em": 15.02,
-      "barthag": 0.8300695139062575
+      "barthag": 0.8300695139062575,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "SMU",
@@ -606,7 +986,14 @@
       "adj_d": 100.96401661022466,
       "adj_t": 71.20474257624902,
       "adj_em": 14.886,
-      "barthag": 0.8294285381118489
+      "barthag": 0.8294285381118489,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Villanova",
@@ -617,7 +1004,14 @@
       "adj_d": 99.15037863860223,
       "adj_t": 67.06645983452,
       "adj_em": 14.616,
-      "barthag": 0.8293945020188851
+      "barthag": 0.8293945020188851,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Minnesota",
@@ -628,7 +1022,14 @@
       "adj_d": 100.36914083198863,
       "adj_t": 64.31347461812976,
       "adj_em": 14.411,
-      "barthag": 0.8238901746780204
+      "barthag": 0.8238901746780204,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "George Washington",
@@ -639,7 +1040,14 @@
       "adj_d": 100.27729182625,
       "adj_t": 68.71593990223201,
       "adj_em": 14.31,
-      "barthag": 0.8225998187565555
+      "barthag": 0.8225998187565555,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Notre Dame",
@@ -650,7 +1058,14 @@
       "adj_d": 104.78067347199952,
       "adj_t": 67.66225692115427,
       "adj_em": 14.896,
-      "barthag": 0.8217995823315631
+      "barthag": 0.8217995823315631,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "DePaul",
@@ -661,7 +1076,14 @@
       "adj_d": 96.66564081155369,
       "adj_t": 66.6488467757536,
       "adj_em": 13.63,
-      "barthag": 0.8200820971368171
+      "barthag": 0.8200820971368171,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Saint Mary's",
@@ -672,7 +1094,14 @@
       "adj_d": 104.83002996275334,
       "adj_t": 68.75435156911445,
       "adj_em": 14.67,
-      "barthag": 0.8185070741033943
+      "barthag": 0.8185070741033943,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Providence",
@@ -683,7 +1112,14 @@
       "adj_d": 97.00191757427051,
       "adj_t": 69.12311548685187,
       "adj_em": 13.517,
-      "barthag": 0.8176045451819103
+      "barthag": 0.8176045451819103,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Arizona St.",
@@ -694,7 +1130,14 @@
       "adj_d": 101.48875850573253,
       "adj_t": 66.00509872317197,
       "adj_em": 14.066,
-      "barthag": 0.8164737457802907
+      "barthag": 0.8164737457802907,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Pittsburgh",
@@ -705,7 +1148,14 @@
       "adj_d": 99.66825503908822,
       "adj_t": 70.37941810439513,
       "adj_em": 13.807,
-      "barthag": 0.8163823573256596
+      "barthag": 0.8163823573256596,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Wichita St.",
@@ -716,7 +1166,14 @@
       "adj_d": 102.53149996075307,
       "adj_t": 68.6091936670078,
       "adj_em": 14.165,
-      "barthag": 0.8157993843064312
+      "barthag": 0.8157993843064312,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "VCU",
@@ -727,7 +1184,14 @@
       "adj_d": 103.3852889104607,
       "adj_t": 66.9212781459826,
       "adj_em": 14.207,
-      "barthag": 0.8146895331477703
+      "barthag": 0.8146895331477703,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Florida St.",
@@ -738,7 +1202,14 @@
       "adj_d": 103.04410355463921,
       "adj_t": 72.78159301837707,
       "adj_em": 13.93,
-      "barthag": 0.8112533292678357
+      "barthag": 0.8112533292678357,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Rutgers",
@@ -749,7 +1220,14 @@
       "adj_d": 103.26320313076181,
       "adj_t": 69.57069741451105,
       "adj_em": 13.859,
-      "barthag": 0.8097317916531448
+      "barthag": 0.8097317916531448,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Wake Forest",
@@ -760,7 +1238,14 @@
       "adj_d": 102.61109214978575,
       "adj_t": 68.95198536358379,
       "adj_em": 13.77,
-      "barthag": 0.8097128759298342
+      "barthag": 0.8097128759298342,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Wisconsin",
@@ -771,7 +1256,14 @@
       "adj_d": 98.7202804125411,
       "adj_t": 68.28058579300104,
       "adj_em": 13.152,
-      "barthag": 0.8081875905283049
+      "barthag": 0.8081875905283049,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "High Point",
@@ -782,7 +1274,14 @@
       "adj_d": 100.68868003890896,
       "adj_t": 71.59692782869205,
       "adj_em": 13.341,
-      "barthag": 0.8070388394313847
+      "barthag": 0.8070388394313847,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Oregon",
@@ -793,7 +1292,14 @@
       "adj_d": 105.15785862363344,
       "adj_t": 68.97404305492282,
       "adj_em": 13.599,
-      "barthag": 0.8019591247266303
+      "barthag": 0.8019591247266303,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UCF",
@@ -804,7 +1310,14 @@
       "adj_d": 104.9681598592363,
       "adj_t": 68.97125952540004,
       "adj_em": 13.228,
-      "barthag": 0.796550344118744
+      "barthag": 0.796550344118744,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Saint Louis",
@@ -815,7 +1328,14 @@
       "adj_d": 104.26274870204779,
       "adj_t": 71.32407895900795,
       "adj_em": 12.961,
-      "barthag": 0.7937179532525911
+      "barthag": 0.7937179532525911,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Nevada",
@@ -826,7 +1346,14 @@
       "adj_d": 101.69791224776827,
       "adj_t": 70.06917733138712,
       "adj_em": 12.446,
-      "barthag": 0.790464128690693
+      "barthag": 0.790464128690693,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Memphis",
@@ -837,7 +1364,14 @@
       "adj_d": 104.953507148294,
       "adj_t": 71.81740419869146,
       "adj_em": 12.702,
-      "barthag": 0.7881455664280342
+      "barthag": 0.7881455664280342,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Maryland",
@@ -848,7 +1382,14 @@
       "adj_d": 103.74828100836059,
       "adj_t": 68.10371519049768,
       "adj_em": 12.344,
-      "barthag": 0.7846132220675456
+      "barthag": 0.7846132220675456,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "South Carolina",
@@ -859,7 +1400,14 @@
       "adj_d": 100.00778673500025,
       "adj_t": 66.73107088516097,
       "adj_em": 11.681,
-      "barthag": 0.7808159465076667
+      "barthag": 0.7808159465076667,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Oklahoma",
@@ -870,7 +1418,14 @@
       "adj_d": 101.55620442338184,
       "adj_t": 66.25118717617123,
       "adj_em": 11.851,
-      "barthag": 0.7806138272389125
+      "barthag": 0.7806138272389125,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UC Santa Barbara",
@@ -881,7 +1436,14 @@
       "adj_d": 101.81451844052395,
       "adj_t": 65.79374645980072,
       "adj_em": 11.707,
-      "barthag": 0.7775825075762574
+      "barthag": 0.7775825075762574,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "New Mexico",
@@ -892,7 +1454,14 @@
       "adj_d": 103.92286229488144,
       "adj_t": 70.12609033432386,
       "adj_em": 11.504,
-      "barthag": 0.7698380571498622
+      "barthag": 0.7698380571498622,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Boise St.",
@@ -903,7 +1472,14 @@
       "adj_d": 102.61119498073397,
       "adj_t": 73.80969600668321,
       "adj_em": 11.221,
-      "barthag": 0.7673505525556131
+      "barthag": 0.7673505525556131,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Texas St.",
@@ -914,7 +1490,14 @@
       "adj_d": 104.00787081884418,
       "adj_t": 65.34227470674199,
       "adj_em": 11.286,
-      "barthag": 0.7657929557151755
+      "barthag": 0.7657929557151755,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Georgetown",
@@ -925,7 +1508,14 @@
       "adj_d": 107.40294696914313,
       "adj_t": 70.07110157974125,
       "adj_em": 11.239,
-      "barthag": 0.7585065587129523
+      "barthag": 0.7585065587129523,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "California",
@@ -936,7 +1526,14 @@
       "adj_d": 104.26909297515093,
       "adj_t": 67.22288950733038,
       "adj_em": 10.908,
-      "barthag": 0.758446888934055
+      "barthag": 0.758446888934055,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Butler",
@@ -947,7 +1544,14 @@
       "adj_d": 102.56488838931112,
       "adj_t": 70.68105211577785,
       "adj_em": 10.542,
-      "barthag": 0.7549422626750372
+      "barthag": 0.7549422626750372,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "George Mason",
@@ -958,7 +1562,14 @@
       "adj_d": 99.26723784711066,
       "adj_t": 66.56900993196919,
       "adj_em": 10.088,
-      "barthag": 0.7527010194876645
+      "barthag": 0.7527010194876645,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Oregon St.",
@@ -969,7 +1580,14 @@
       "adj_d": 107.65555445051216,
       "adj_t": 71.6917127784118,
       "adj_em": 10.867,
-      "barthag": 0.751369378419739
+      "barthag": 0.751369378419739,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Boston College",
@@ -980,7 +1598,14 @@
       "adj_d": 104.14301088841694,
       "adj_t": 62.93502685250856,
       "adj_em": 10.473,
-      "barthag": 0.750634757376155
+      "barthag": 0.750634757376155,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Tulsa",
@@ -991,7 +1616,14 @@
       "adj_d": 101.26455349447774,
       "adj_t": 67.28819198631152,
       "adj_em": 9.481,
-      "barthag": 0.7367696296874647
+      "barthag": 0.7367696296874647,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Wyoming",
@@ -1002,7 +1634,14 @@
       "adj_d": 103.85218101114154,
       "adj_t": 65.02022902284574,
       "adj_em": 9.693,
-      "barthag": 0.7361679955610025
+      "barthag": 0.7361679955610025,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Seattle",
@@ -1013,7 +1652,14 @@
       "adj_d": 98.71869211703984,
       "adj_t": 68.90610693640929,
       "adj_em": 9.126,
-      "barthag": 0.7343572508738472
+      "barthag": 0.7343572508738472,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Santa Clara",
@@ -1024,7 +1670,14 @@
       "adj_d": 104.6384041651276,
       "adj_t": 72.10249551493403,
       "adj_em": 9.58,
-      "barthag": 0.7325109795082859
+      "barthag": 0.7325109795082859,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Davidson",
@@ -1035,7 +1688,14 @@
       "adj_d": 99.81134755765129,
       "adj_t": 65.38528280416183,
       "adj_em": 8.993,
-      "barthag": 0.7295105097096488
+      "barthag": 0.7295105097096488,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Stanford",
@@ -1046,7 +1706,14 @@
       "adj_d": 100.1556940978964,
       "adj_t": 65.44078831138084,
       "adj_em": 8.926,
-      "barthag": 0.7274672116460941
+      "barthag": 0.7274672116460941,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UC Irvine",
@@ -1057,7 +1724,14 @@
       "adj_d": 100.59439196285169,
       "adj_t": 70.2732561285069,
       "adj_em": 8.771,
-      "barthag": 0.7233979155166435
+      "barthag": 0.7233979155166435,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Colorado",
@@ -1068,7 +1742,14 @@
       "adj_d": 103.82687913109902,
       "adj_t": 67.6889387841805,
       "adj_em": 9.026,
-      "barthag": 0.7228497506503594
+      "barthag": 0.7228497506503594,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Washington",
@@ -1079,7 +1760,14 @@
       "adj_d": 105.49814788612665,
       "adj_t": 67.66419199655631,
       "adj_em": 8.633,
-      "barthag": 0.7118868337264235
+      "barthag": 0.7118868337264235,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Western Kentucky",
@@ -1090,7 +1778,14 @@
       "adj_d": 103.64715668469886,
       "adj_t": 71.71190839609554,
       "adj_em": 8.233,
-      "barthag": 0.7066256254861106
+      "barthag": 0.7066256254861106,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Akron",
@@ -1101,7 +1796,14 @@
       "adj_d": 103.15019357936495,
       "adj_t": 67.02122746353302,
       "adj_em": 7.743,
-      "barthag": 0.6968535526114102
+      "barthag": 0.6968535526114102,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "South Florida",
@@ -1112,7 +1814,14 @@
       "adj_d": 108.18632653674854,
       "adj_t": 70.79922747042804,
       "adj_em": 7.663,
-      "barthag": 0.6871899942042471
+      "barthag": 0.6871899942042471,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Clemson",
@@ -1123,7 +1832,14 @@
       "adj_d": 102.26740817438872,
       "adj_t": 65.83374153859808,
       "adj_em": 7.183,
-      "barthag": 0.6858157930772966
+      "barthag": 0.6858157930772966,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Charlotte",
@@ -1134,7 +1850,14 @@
       "adj_d": 105.81584729753845,
       "adj_t": 67.03989333499078,
       "adj_em": 7.348,
-      "barthag": 0.6839765283439871
+      "barthag": 0.6839765283439871,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UNC Wilmington",
@@ -1145,7 +1868,14 @@
       "adj_d": 109.40575651613449,
       "adj_t": 67.99022685998007,
       "adj_em": 7.589,
-      "barthag": 0.6837973225011063
+      "barthag": 0.6837973225011063,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Colorado St.",
@@ -1156,7 +1886,14 @@
       "adj_d": 107.26684821090001,
       "adj_t": 69.1883928168898,
       "adj_em": 7.337,
-      "barthag": 0.6815305131525023
+      "barthag": 0.6815305131525023,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Miami OH",
@@ -1167,7 +1904,14 @@
       "adj_d": 106.71916884573083,
       "adj_t": 71.11040316155362,
       "adj_em": 7.196,
-      "barthag": 0.6792755741294153
+      "barthag": 0.6792755741294153,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Kansas St.",
@@ -1178,7 +1922,14 @@
       "adj_d": 103.62444458134824,
       "adj_t": 70.69799562125412,
       "adj_em": 6.861,
-      "barthag": 0.6763902037484356
+      "barthag": 0.6763902037484356,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Penn St.",
@@ -1189,7 +1940,14 @@
       "adj_d": 106.42940914446028,
       "adj_t": 68.28508197525811,
       "adj_em": 6.906,
-      "barthag": 0.6732600215481057
+      "barthag": 0.6732600215481057,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Tennessee Tech",
@@ -1200,7 +1958,14 @@
       "adj_d": 109.48784135254517,
       "adj_t": 76.93136445793118,
       "adj_em": 7.075,
-      "barthag": 0.6726221285961644
+      "barthag": 0.6726221285961644,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "McNeese St.",
@@ -1211,7 +1976,14 @@
       "adj_d": 107.25386695067586,
       "adj_t": 66.01258140932474,
       "adj_em": 6.788,
-      "barthag": 0.6694599415821442
+      "barthag": 0.6694599415821442,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Illinois St.",
@@ -1222,7 +1994,14 @@
       "adj_d": 107.41347088676642,
       "adj_t": 65.42376328279677,
       "adj_em": 6.313,
-      "barthag": 0.6585269621038499
+      "barthag": 0.6585269621038499,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Wright St.",
@@ -1233,7 +2012,14 @@
       "adj_d": 107.60737875087803,
       "adj_t": 67.28651507921455,
       "adj_em": 5.884,
-      "barthag": 0.6484405534363448
+      "barthag": 0.6484405534363448,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "St. Bonaventure",
@@ -1244,7 +2030,14 @@
       "adj_d": 105.1469246074225,
       "adj_t": 65.47555333241603,
       "adj_em": 5.592,
-      "barthag": 0.6447152449277969
+      "barthag": 0.6447152449277969,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "San Diego",
@@ -1255,7 +2048,14 @@
       "adj_d": 105.19696377791735,
       "adj_t": 66.39255187453126,
       "adj_em": 5.445,
-      "barthag": 0.6411489634586708
+      "barthag": 0.6411489634586708,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UNLV",
@@ -1266,7 +2066,14 @@
       "adj_d": 105.53495098463881,
       "adj_t": 71.67713554739608,
       "adj_em": 5.43,
-      "barthag": 0.6403692886195594
+      "barthag": 0.6403692886195594,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Dayton",
@@ -1277,7 +2084,14 @@
       "adj_d": 105.57784912150032,
       "adj_t": 66.95295823861544,
       "adj_em": 5.334,
-      "barthag": 0.6380208402154479
+      "barthag": 0.6380208402154479,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "James Madison",
@@ -1288,7 +2102,14 @@
       "adj_d": 106.88068122356992,
       "adj_t": 66.24813755955998,
       "adj_em": 5.236,
-      "barthag": 0.6341382963690179
+      "barthag": 0.6341382963690179,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Montana St.",
@@ -1299,7 +2120,14 @@
       "adj_d": 105.91427248203235,
       "adj_t": 65.6739608986174,
       "adj_em": 4.851,
-      "barthag": 0.6259678045677192
+      "barthag": 0.6259678045677192,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northwestern",
@@ -1310,7 +2138,14 @@
       "adj_d": 104.98573002309585,
       "adj_t": 65.68708213733669,
       "adj_em": 4.386,
-      "barthag": 0.6155388283573107
+      "barthag": 0.6155388283573107,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Saint Joseph's",
@@ -1321,7 +2156,14 @@
       "adj_d": 99.50041637509342,
       "adj_t": 71.69851797579891,
       "adj_em": 3.917,
-      "barthag": 0.6092111906345713
+      "barthag": 0.6092111906345713,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Sam Houston St.",
@@ -1332,7 +2174,14 @@
       "adj_d": 104.82204744872602,
       "adj_t": 71.41185610987345,
       "adj_em": 4.124,
-      "barthag": 0.6091537373577142
+      "barthag": 0.6091537373577142,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Fordham",
@@ -1343,7 +2192,14 @@
       "adj_d": 105.66003607568882,
       "adj_t": 68.65538633081677,
       "adj_em": 3.932,
-      "barthag": 0.6035386725277699
+      "barthag": 0.6035386725277699,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Loyola Chicago",
@@ -1354,7 +2210,14 @@
       "adj_d": 102.04870965739718,
       "adj_t": 67.0320662412295,
       "adj_em": 3.707,
-      "barthag": 0.6011795181310707
+      "barthag": 0.6011795181310707,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Richmond",
@@ -1365,7 +2228,14 @@
       "adj_d": 109.46314144276593,
       "adj_t": 68.88292886341915,
       "adj_em": 3.939,
-      "barthag": 0.6002628493472194
+      "barthag": 0.6002628493472194,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Illinois Chicago",
@@ -1376,7 +2246,14 @@
       "adj_d": 104.69248851968749,
       "adj_t": 64.80663325396854,
       "adj_em": 3.708,
-      "barthag": 0.5987376719787912
+      "barthag": 0.5987376719787912,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Furman",
@@ -1387,7 +2264,14 @@
       "adj_d": 107.327153182037,
       "adj_t": 69.50126676731348,
       "adj_em": 3.588,
-      "barthag": 0.5934400340414708
+      "barthag": 0.5934400340414708,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Rhode Island",
@@ -1398,7 +2282,14 @@
       "adj_d": 107.90081101461215,
       "adj_t": 66.55532108187695,
       "adj_em": 3.601,
-      "barthag": 0.5932783272047353
+      "barthag": 0.5932783272047353,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Liberty",
@@ -1409,7 +2300,14 @@
       "adj_d": 111.34556064196029,
       "adj_t": 64.11450266259078,
       "adj_em": 3.366,
-      "barthag": 0.5848063533127831
+      "barthag": 0.5848063533127831,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Penn",
@@ -1420,7 +2318,14 @@
       "adj_d": 108.66854297949101,
       "adj_t": 71.1584307160077,
       "adj_em": 2.683,
-      "barthag": 0.5696568209993097
+      "barthag": 0.5696568209993097,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Pepperdine",
@@ -1431,7 +2336,14 @@
       "adj_d": 109.93292898618898,
       "adj_t": 66.81697710317762,
       "adj_em": 2.369,
-      "barthag": 0.5610018572370389
+      "barthag": 0.5610018572370389,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Kennesaw St.",
@@ -1442,7 +2354,14 @@
       "adj_d": 102.86779776977674,
       "adj_t": 72.73418464523189,
       "adj_em": 2.083,
-      "barthag": 0.5573803657962176
+      "barthag": 0.5573803657962176,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Old Dominion",
@@ -1453,7 +2372,14 @@
       "adj_d": 107.60937945259364,
       "adj_t": 63.19806321743385,
       "adj_em": 2.157,
-      "barthag": 0.5568206020753043
+      "barthag": 0.5568206020753043,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Texas",
@@ -1464,7 +2390,14 @@
       "adj_d": 102.28321255243407,
       "adj_t": 68.06097836708487,
       "adj_em": 2.05,
-      "barthag": 0.5568154678749838
+      "barthag": 0.5568154678749838,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Belmont",
@@ -1475,7 +2408,14 @@
       "adj_d": 105.95867491403331,
       "adj_t": 66.81291397106942,
       "adj_em": 1.977,
-      "barthag": 0.5529363176603187
+      "barthag": 0.5529363176603187,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Pacific",
@@ -1486,7 +2426,14 @@
       "adj_d": 105.15336743731342,
       "adj_t": 64.50468806920007,
       "adj_em": 1.859,
-      "barthag": 0.5502124993698467
+      "barthag": 0.5502124993698467,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Appalachian St.",
@@ -1497,7 +2444,14 @@
       "adj_d": 104.40709970971955,
       "adj_t": 64.21445710716866,
       "adj_em": 1.363,
-      "barthag": 0.5372238543568453
+      "barthag": 0.5372238543568453,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Arkansas St.",
@@ -1508,7 +2462,14 @@
       "adj_d": 108.74995892185754,
       "adj_t": 74.8060823641432,
       "adj_em": 1.28,
-      "barthag": 0.5335992062108352
+      "barthag": 0.5335992062108352,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Temple",
@@ -1519,7 +2480,14 @@
       "adj_d": 111.5400692136787,
       "adj_t": 67.90919563474297,
       "adj_em": 1.297,
-      "barthag": 0.5331900585272993
+      "barthag": 0.5331900585272993,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Western Michigan",
@@ -1530,7 +2498,14 @@
       "adj_d": 108.07057114105876,
       "adj_t": 67.49900212422764,
       "adj_em": 1.189,
-      "barthag": 0.5314061072413716
+      "barthag": 0.5314061072413716,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Central Arkansas",
@@ -1541,7 +2516,14 @@
       "adj_d": 107.3271273166423,
       "adj_t": 69.92016958091389,
       "adj_em": 1.079,
-      "barthag": 0.5287283469689369
+      "barthag": 0.5287283469689369,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "St. Thomas",
@@ -1552,7 +2534,14 @@
       "adj_d": 111.97325194532633,
       "adj_t": 67.04526494206605,
       "adj_em": 0.811,
-      "barthag": 0.52073577088373
+      "barthag": 0.52073577088373,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Hawaii",
@@ -1563,7 +2552,14 @@
       "adj_d": 104.15368204013026,
       "adj_t": 68.3905809539068,
       "adj_em": 0.727,
-      "barthag": 0.5199822978716395
+      "barthag": 0.5199822978716395,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Tennessee St.",
@@ -1574,7 +2570,14 @@
       "adj_d": 103.03410324405024,
       "adj_t": 72.87231005023229,
       "adj_em": 0.711,
-      "barthag": 0.519764582025639
+      "barthag": 0.519764582025639,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UTEP",
@@ -1585,7 +2588,14 @@
       "adj_d": 106.87679472007096,
       "adj_t": 66.51781541186128,
       "adj_em": 0.705,
-      "barthag": 0.5188847742041004
+      "barthag": 0.5188847742041004,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Stephen F. Austin",
@@ -1596,7 +2606,14 @@
       "adj_d": 108.89892729736567,
       "adj_t": 68.251166836471,
       "adj_em": 0.688,
-      "barthag": 0.5181072302970123
+      "barthag": 0.5181072302970123,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Kent St.",
@@ -1607,7 +2624,14 @@
       "adj_d": 105.6147452464227,
       "adj_t": 67.70791687379607,
       "adj_em": 0.532,
-      "barthag": 0.5144521111738969
+      "barthag": 0.5144521111738969,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Georgia Tech",
@@ -1618,7 +2642,14 @@
       "adj_d": 108.53050076618291,
       "adj_t": 73.08221858522774,
       "adj_em": 0.424,
-      "barthag": 0.5112146924685352
+      "barthag": 0.5112146924685352,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "San Francisco",
@@ -1629,7 +2660,14 @@
       "adj_d": 102.85403901364876,
       "adj_t": 66.38258078129485,
       "adj_em": 0.358,
-      "barthag": 0.5099968941254008
+      "barthag": 0.5099968941254008,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Charleston",
@@ -1640,7 +2678,14 @@
       "adj_d": 110.68727539728695,
       "adj_t": 73.23182898177382,
       "adj_em": 0.338,
-      "barthag": 0.5087617706805305
+      "barthag": 0.5087617706805305,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Portland St.",
@@ -1651,7 +2696,14 @@
       "adj_d": 108.08770358074658,
       "adj_t": 70.47511822458378,
       "adj_em": 0.249,
-      "barthag": 0.5066244084085242
+      "barthag": 0.5066244084085242,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Duquesne",
@@ -1662,7 +2714,14 @@
       "adj_d": 108.94479737006102,
       "adj_t": 64.70536988270845,
       "adj_em": 0.145,
-      "barthag": 0.503811286748701
+      "barthag": 0.503811286748701,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "San Jose St.",
@@ -1673,7 +2732,14 @@
       "adj_d": 111.07882668498598,
       "adj_t": 68.44790081298504,
       "adj_em": 0.083,
-      "barthag": 0.5021376836385846
+      "barthag": 0.5021376836385846,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Towson",
@@ -1684,7 +2750,14 @@
       "adj_d": 101.54889395675808,
       "adj_t": 66.84565783728752,
       "adj_em": 0.071,
-      "barthag": 0.5019974689364275
+      "barthag": 0.5019974689364275,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cal St. Fullerton",
@@ -1695,7 +2768,14 @@
       "adj_d": 107.72229467549465,
       "adj_t": 74.83921443125165,
       "adj_em": 0.067,
-      "barthag": 0.5017961390460389
+      "barthag": 0.5017961390460389,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Valparaiso",
@@ -1706,7 +2786,14 @@
       "adj_d": 107.07374497553695,
       "adj_t": 70.98770536205102,
       "adj_em": 0.054,
-      "barthag": 0.5014591862181532
+      "barthag": 0.5014591862181532,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Utah",
@@ -1717,7 +2804,14 @@
       "adj_d": 106.97179191740032,
       "adj_t": 66.78555586685171,
       "adj_em": -0.047,
-      "barthag": 0.49873789207214686
+      "barthag": 0.49873789207214686,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Washington St.",
@@ -1728,7 +2822,14 @@
       "adj_d": 108.61392111452824,
       "adj_t": 66.60902718308371,
       "adj_em": -0.122,
-      "barthag": 0.49676896974048174
+      "barthag": 0.49676896974048174,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Stony Brook",
@@ -1739,7 +2840,14 @@
       "adj_d": 108.16143521556629,
       "adj_t": 64.41941278253485,
       "adj_em": -0.251,
-      "barthag": 0.4933275823492916
+      "barthag": 0.4933275823492916,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Rice",
@@ -1750,7 +2858,14 @@
       "adj_d": 110.23981265750675,
       "adj_t": 68.23004411196338,
       "adj_em": -0.386,
-      "barthag": 0.4899287791686081
+      "barthag": 0.4899287791686081,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Southern Illinois",
@@ -1761,7 +2876,14 @@
       "adj_d": 108.95065116314088,
       "adj_t": 69.69675761889845,
       "adj_em": -0.463,
-      "barthag": 0.4877542225966681
+      "barthag": 0.4877542225966681,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "William & Mary",
@@ -1772,7 +2894,14 @@
       "adj_d": 110.9198730754212,
       "adj_t": 72.994024776631,
       "adj_em": -0.591,
-      "barthag": 0.48463287937863
+      "barthag": 0.48463287937863,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Siena",
@@ -1783,7 +2912,14 @@
       "adj_d": 112.10141905706303,
       "adj_t": 78.42075047186086,
       "adj_em": -0.644,
-      "barthag": 0.48344586867873474
+      "barthag": 0.48344586867873474,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Drake",
@@ -1794,7 +2930,14 @@
       "adj_d": 109.00651286439458,
       "adj_t": 65.51200599214881,
       "adj_em": -0.783,
-      "barthag": 0.4792877147728417
+      "barthag": 0.4792877147728417,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Delaware",
@@ -1805,7 +2948,14 @@
       "adj_d": 107.65856392096444,
       "adj_t": 67.31229319616628,
       "adj_em": -0.812,
-      "barthag": 0.47824641237779086
+      "barthag": 0.47824641237779086,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Utah Valley",
@@ -1816,7 +2966,14 @@
       "adj_d": 105.95490856876394,
       "adj_t": 70.93891059369265,
       "adj_em": -0.867,
-      "barthag": 0.47638703731825555
+      "barthag": 0.47638703731825555,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Florida Atlantic",
@@ -1827,7 +2984,14 @@
       "adj_d": 111.82017714727255,
       "adj_t": 69.61702270576296,
       "adj_em": -0.925,
-      "barthag": 0.47613162057451
+      "barthag": 0.47613162057451,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Marshall",
@@ -1838,7 +3002,14 @@
       "adj_d": 105.42230848312997,
       "adj_t": 72.9179559460869,
       "adj_em": -0.874,
-      "barthag": 0.4760885065874378
+      "barthag": 0.4760885065874378,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Princeton",
@@ -1849,7 +3020,14 @@
       "adj_d": 108.11898497092673,
       "adj_t": 66.65505453303464,
       "adj_em": -0.951,
-      "barthag": 0.47461960701721595
+      "barthag": 0.47461960701721595,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "FIU",
@@ -1860,7 +3038,14 @@
       "adj_d": 108.88413433425437,
       "adj_t": 74.05711035957282,
       "adj_em": -1.062,
-      "barthag": 0.4718547149342539
+      "barthag": 0.4718547149342539,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UAB",
@@ -1871,7 +3056,14 @@
       "adj_d": 110.98715549866594,
       "adj_t": 67.81736516379661,
       "adj_em": -1.171,
-      "barthag": 0.4695539774078668
+      "barthag": 0.4695539774078668,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Eastern Michigan",
@@ -1882,7 +3074,14 @@
       "adj_d": 104.39802154113823,
       "adj_t": 64.2906921202043,
       "adj_em": -1.185,
-      "barthag": 0.4672380294161463
+      "barthag": 0.4672380294161463,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Bowling Green",
@@ -1893,7 +3092,14 @@
       "adj_d": 113.86432442500063,
       "adj_t": 67.83861604482368,
       "adj_em": -1.383,
-      "barthag": 0.4649246266416639
+      "barthag": 0.4649246266416639,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Middle Tennessee",
@@ -1904,7 +3110,14 @@
       "adj_d": 109.01690215050363,
       "adj_t": 66.44442865431309,
       "adj_em": -1.452,
-      "barthag": 0.4615325853831155
+      "barthag": 0.4615325853831155,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Bethune Cookman",
@@ -1915,7 +3128,14 @@
       "adj_d": 107.74859678033606,
       "adj_t": 69.12588718891973,
       "adj_em": -1.445,
-      "barthag": 0.4612711436802975
+      "barthag": 0.4612711436802975,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "American",
@@ -1926,7 +3146,14 @@
       "adj_d": 110.17001001159365,
       "adj_t": 66.72749888328238,
       "adj_em": -1.616,
-      "barthag": 0.4576178033480905
+      "barthag": 0.4576178033480905,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Ohio",
@@ -1937,7 +3164,14 @@
       "adj_d": 110.69916863047501,
       "adj_t": 72.59729433184415,
       "adj_em": -1.682,
-      "barthag": 0.4560829219311444
+      "barthag": 0.4560829219311444,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Campbell",
@@ -1948,7 +3182,14 @@
       "adj_d": 113.77175533707423,
       "adj_t": 66.1309828832637,
       "adj_em": -2.019,
-      "barthag": 0.448704747598122
+      "barthag": 0.448704747598122,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Toledo",
@@ -1959,7 +3200,14 @@
       "adj_d": 108.30350228652199,
       "adj_t": 69.8050329001962,
       "adj_em": -1.944,
-      "barthag": 0.4481025982149293
+      "barthag": 0.4481025982149293,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northern Iowa",
@@ -1970,7 +3218,14 @@
       "adj_d": 110.95827841982566,
       "adj_t": 68.20426624366861,
       "adj_em": -2.067,
-      "barthag": 0.44615119164924294
+      "barthag": 0.44615119164924294,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Massachusetts",
@@ -1981,7 +3236,14 @@
       "adj_d": 102.3620306180515,
       "adj_t": 71.54556900590117,
       "adj_em": -2.045,
-      "barthag": 0.4422512898686966
+      "barthag": 0.4422512898686966,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Colgate",
@@ -1992,7 +3254,14 @@
       "adj_d": 108.17311798066677,
       "adj_t": 65.67629666426056,
       "adj_em": -2.184,
-      "barthag": 0.4416156646289489
+      "barthag": 0.4416156646289489,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "New Mexico St.",
@@ -2003,7 +3272,14 @@
       "adj_d": 105.51753264528406,
       "adj_t": 67.02556370893794,
       "adj_em": -2.171,
-      "barthag": 0.4405086012702343
+      "barthag": 0.4405086012702343,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northern Illinois",
@@ -2014,7 +3290,14 @@
       "adj_d": 115.09638239120346,
       "adj_t": 63.66853067554166,
       "adj_em": -2.404,
-      "barthag": 0.43959848960554515
+      "barthag": 0.43959848960554515,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Queens",
@@ -2025,7 +3308,14 @@
       "adj_d": 114.83431210639077,
       "adj_t": 71.18729620958821,
       "adj_em": -2.459,
-      "barthag": 0.4380903374316493
+      "barthag": 0.4380903374316493,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Columbia",
@@ -2036,7 +3326,14 @@
       "adj_d": 110.76478063513672,
       "adj_t": 67.41081105077625,
       "adj_em": -2.564,
-      "barthag": 0.43307553195523885
+      "barthag": 0.43307553195523885,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Loyola Marymount",
@@ -2047,7 +3344,14 @@
       "adj_d": 108.24282028123135,
       "adj_t": 67.90904264943222,
       "adj_em": -2.539,
-      "barthag": 0.4321800382706629
+      "barthag": 0.4321800382706629,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Lamar",
@@ -2058,7 +3362,14 @@
       "adj_d": 110.74716927336675,
       "adj_t": 74.85975709828425,
       "adj_em": -2.609,
-      "barthag": 0.43188897071813503
+      "barthag": 0.43188897071813503,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Louisiana Tech",
@@ -2069,7 +3380,14 @@
       "adj_d": 101.957820387232,
       "adj_t": 66.40256374123751,
       "adj_em": -2.426,
-      "barthag": 0.43120152544966295
+      "barthag": 0.43120152544966295,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Texas A&M Corpus Chris",
@@ -2080,7 +3398,14 @@
       "adj_d": 106.27963156286992,
       "adj_t": 69.5354291050876,
       "adj_em": -2.656,
-      "barthag": 0.4277347316471804
+      "barthag": 0.4277347316471804,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Georgia St.",
@@ -2091,7 +3416,14 @@
       "adj_d": 112.5281766229216,
       "adj_t": 66.72507492815109,
       "adj_em": -2.942,
-      "barthag": 0.4244209825989418
+      "barthag": 0.4244209825989418,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Tulane",
@@ -2102,7 +3434,14 @@
       "adj_d": 110.95966334547091,
       "adj_t": 69.66312299678656,
       "adj_em": -2.915,
-      "barthag": 0.4240486401200637
+      "barthag": 0.4240486401200637,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Fresno St.",
@@ -2113,7 +3452,14 @@
       "adj_d": 112.02279354615624,
       "adj_t": 67.86852695159408,
       "adj_em": -2.987,
-      "barthag": 0.42290923615923887
+      "barthag": 0.42290923615923887,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "East Tennessee St.",
@@ -2124,7 +3470,14 @@
       "adj_d": 109.08928591452313,
       "adj_t": 65.7589203844948,
       "adj_em": -3.052,
-      "barthag": 0.4191405377859136
+      "barthag": 0.4191405377859136,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Howard",
@@ -2135,7 +3488,14 @@
       "adj_d": 104.62419188937005,
       "adj_t": 70.46115261049691,
       "adj_em": -3.032,
-      "barthag": 0.4162530026370419
+      "barthag": 0.4162530026370419,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Buffalo",
@@ -2146,7 +3506,14 @@
       "adj_d": 110.4120409706973,
       "adj_t": 65.9191894087478,
       "adj_em": -3.209,
-      "barthag": 0.4160147848170841
+      "barthag": 0.4160147848170841,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cornell",
@@ -2157,7 +3524,14 @@
       "adj_d": 111.17149498852856,
       "adj_t": 72.86934946256622,
       "adj_em": -3.427,
-      "barthag": 0.410927192701581
+      "barthag": 0.410927192701581,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Yale",
@@ -2168,7 +3542,14 @@
       "adj_d": 107.51498075099329,
       "adj_t": 64.41477637660746,
       "adj_em": -3.327,
-      "barthag": 0.4105975701887925
+      "barthag": 0.4105975701887925,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UC Davis",
@@ -2179,7 +3560,14 @@
       "adj_d": 106.48549574695792,
       "adj_t": 69.06853291041412,
       "adj_em": -3.304,
-      "barthag": 0.41036262899466464
+      "barthag": 0.41036262899466464,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Oral Roberts",
@@ -2190,7 +3578,14 @@
       "adj_d": 112.33995477795779,
       "adj_t": 67.34253529518875,
       "adj_em": -3.496,
-      "barthag": 0.41010209595463454
+      "barthag": 0.41010209595463454,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "South Dakota St.",
@@ -2201,7 +3596,14 @@
       "adj_d": 113.30159826874618,
       "adj_t": 65.98061485312667,
       "adj_em": -3.538,
-      "barthag": 0.4097904390269247
+      "barthag": 0.4097904390269247,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Houston Christian",
@@ -2212,7 +3614,14 @@
       "adj_d": 113.25385219164968,
       "adj_t": 68.26824835938991,
       "adj_em": -3.567,
-      "barthag": 0.40901003432205096
+      "barthag": 0.40901003432205096,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cal St. Northridge",
@@ -2223,7 +3632,14 @@
       "adj_d": 108.5810014753678,
       "adj_t": 75.55614083722509,
       "adj_em": -3.428,
-      "barthag": 0.4088149742204299
+      "barthag": 0.4088149742204299,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Boston University",
@@ -2234,7 +3650,14 @@
       "adj_d": 110.50533322493482,
       "adj_t": 67.02204534037479,
       "adj_em": -3.575,
-      "barthag": 0.4065678023069725
+      "barthag": 0.4065678023069725,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Tennessee Martin",
@@ -2245,7 +3668,14 @@
       "adj_d": 107.61188734628905,
       "adj_t": 66.50055154608985,
       "adj_em": -3.616,
-      "barthag": 0.40298817231491846
+      "barthag": 0.40298817231491846,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Idaho",
@@ -2256,7 +3686,14 @@
       "adj_d": 111.98755407755709,
       "adj_t": 66.66921887593793,
       "adj_em": -3.802,
-      "barthag": 0.4019943791174281
+      "barthag": 0.4019943791174281,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "La Salle",
@@ -2267,7 +3704,14 @@
       "adj_d": 112.87108070236913,
       "adj_t": 68.36800428528032,
       "adj_em": -3.838,
-      "barthag": 0.40183699516564314
+      "barthag": 0.40183699516564314,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northeastern",
@@ -2278,7 +3722,14 @@
       "adj_d": 112.80384638075162,
       "adj_t": 70.41570417359372,
       "adj_em": -3.947,
-      "barthag": 0.39900911675153483
+      "barthag": 0.39900911675153483,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Sacramento St.",
@@ -2289,7 +3740,14 @@
       "adj_d": 108.77290767077065,
       "adj_t": 71.76360162167126,
       "adj_em": -3.983,
-      "barthag": 0.39437029790895894
+      "barthag": 0.39437029790895894,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Chattanooga",
@@ -2300,7 +3758,14 @@
       "adj_d": 113.10487900472663,
       "adj_t": 68.05072109860654,
       "adj_em": -4.152,
-      "barthag": 0.39410131360529643
+      "barthag": 0.39410131360529643,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Jacksonville St.",
@@ -2311,7 +3776,14 @@
       "adj_d": 112.98016088634284,
       "adj_t": 65.01548545766497,
       "adj_em": -4.222,
-      "barthag": 0.39222888900244135
+      "barthag": 0.39222888900244135,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Elon",
@@ -2322,7 +3794,14 @@
       "adj_d": 110.71895885441808,
       "adj_t": 67.69924488207712,
       "adj_em": -4.228,
-      "barthag": 0.38989085091747794
+      "barthag": 0.38989085091747794,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Green Bay",
@@ -2333,7 +3812,14 @@
       "adj_d": 111.36717911509486,
       "adj_t": 68.1935836471399,
       "adj_em": -4.66,
-      "barthag": 0.3795195973926822
+      "barthag": 0.3795195973926822,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Merrimack",
@@ -2344,7 +3830,14 @@
       "adj_d": 109.07050363679556,
       "adj_t": 62.3837844272422,
       "adj_em": -4.654,
-      "barthag": 0.3771864217359664
+      "barthag": 0.3771864217359664,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Vermont",
@@ -2355,7 +3848,14 @@
       "adj_d": 117.03613773091371,
       "adj_t": 62.616841146222775,
       "adj_em": -5.127,
-      "barthag": 0.3739811670673187
+      "barthag": 0.3739811670673187,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Western Carolina",
@@ -2366,7 +3866,14 @@
       "adj_d": 111.15205259419822,
       "adj_t": 67.05091571840694,
       "adj_em": -4.899,
-      "barthag": 0.3732417509880816
+      "barthag": 0.3732417509880816,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cal Poly",
@@ -2377,7 +3884,14 @@
       "adj_d": 113.45953323315561,
       "adj_t": 71.47636364201604,
       "adj_em": -5.169,
-      "barthag": 0.3690768989591788
+      "barthag": 0.3690768989591788,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northwestern St.",
@@ -2388,7 +3902,14 @@
       "adj_d": 108.65860812198505,
       "adj_t": 64.42966666562828,
       "adj_em": -4.998,
-      "barthag": 0.3678462410228689
+      "barthag": 0.3678462410228689,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Denver",
@@ -2399,7 +3920,14 @@
       "adj_d": 112.68142310776871,
       "adj_t": 64.72689028594768,
       "adj_em": -5.203,
-      "barthag": 0.36734462829806525
+      "barthag": 0.36734462829806525,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Florida Gulf Coast",
@@ -2410,7 +3938,14 @@
       "adj_d": 112.18389003569419,
       "adj_t": 67.96672971408306,
       "adj_em": -5.204,
-      "barthag": 0.366727449086122
+      "barthag": 0.366727449086122,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Tarleton St.",
@@ -2421,7 +3956,14 @@
       "adj_d": 109.0384781045223,
       "adj_t": 68.76161917203537,
       "adj_em": -5.108,
-      "barthag": 0.3654590383954622
+      "barthag": 0.3654590383954622,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Mercer",
@@ -2432,7 +3974,14 @@
       "adj_d": 110.89874374585786,
       "adj_t": 72.5080388026853,
       "adj_em": -5.245,
-      "barthag": 0.3641923600179539
+      "barthag": 0.3641923600179539,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Portland",
@@ -2443,7 +3992,14 @@
       "adj_d": 108.53348781616668,
       "adj_t": 70.10336050289946,
       "adj_em": -5.185,
-      "barthag": 0.36287116853954504
+      "barthag": 0.36287116853954504,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Harvard",
@@ -2454,7 +4010,14 @@
       "adj_d": 107.98706370522432,
       "adj_t": 63.83818324823626,
       "adj_em": -5.179,
-      "barthag": 0.3623445699773326
+      "barthag": 0.3623445699773326,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Samford",
@@ -2465,7 +4028,14 @@
       "adj_d": 114.53565450443901,
       "adj_t": 66.79804250687768,
       "adj_em": -5.493,
-      "barthag": 0.36234093232777304
+      "barthag": 0.36234093232777304,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UT Rio Grande Valley",
@@ -2476,7 +4046,14 @@
       "adj_d": 109.10022583853285,
       "adj_t": 64.61337110157977,
       "adj_em": -5.249,
-      "barthag": 0.3619322874077201
+      "barthag": 0.3619322874077201,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Coastal Carolina",
@@ -2487,7 +4064,14 @@
       "adj_d": 108.55652632956603,
       "adj_t": 69.57531385695691,
       "adj_em": -5.483,
-      "barthag": 0.35524934928377044
+      "barthag": 0.35524934928377044,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Dakota St.",
@@ -2498,7 +4082,14 @@
       "adj_d": 117.93165222629676,
       "adj_t": 67.73170926694911,
       "adj_em": -5.957,
-      "barthag": 0.35523088531802427
+      "barthag": 0.35523088531802427,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Hofstra",
@@ -2509,7 +4100,14 @@
       "adj_d": 109.28431453832908,
       "adj_t": 62.980797865366895,
       "adj_em": -5.527,
-      "barthag": 0.3550693633267778
+      "barthag": 0.3550693633267778,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cal St. Bakersfield",
@@ -2520,7 +4118,14 @@
       "adj_d": 108.20136946233167,
       "adj_t": 72.19278471180438,
       "adj_em": -5.504,
-      "barthag": 0.3542562174880368
+      "barthag": 0.3542562174880368,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Evansville",
@@ -2531,7 +4136,14 @@
       "adj_d": 111.3749356248284,
       "adj_t": 68.05510396234482,
       "adj_em": -5.758,
-      "barthag": 0.3519432389593078
+      "barthag": 0.3519432389593078,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UC San Diego",
@@ -2542,7 +4154,14 @@
       "adj_d": 115.0712291588427,
       "adj_t": 68.71132635716785,
       "adj_em": -5.968,
-      "barthag": 0.3515073279137683
+      "barthag": 0.3515073279137683,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Austin Peay",
@@ -2553,7 +4172,14 @@
       "adj_d": 108.0307939152442,
       "adj_t": 70.21227551506335,
       "adj_em": -5.67,
-      "barthag": 0.34978824540989367
+      "barthag": 0.34978824540989367,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northern Arizona",
@@ -2564,7 +4190,14 @@
       "adj_d": 116.34144280569423,
       "adj_t": 64.21903380891911,
       "adj_em": -6.264,
-      "barthag": 0.3460536161705364
+      "barthag": 0.3460536161705364,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Iona",
@@ -2575,7 +4208,14 @@
       "adj_d": 107.4609266868155,
       "adj_t": 65.05128218628657,
       "adj_em": -5.947,
-      "barthag": 0.3419294069985177
+      "barthag": 0.3419294069985177,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Troy",
@@ -2586,7 +4226,14 @@
       "adj_d": 113.79837006755663,
       "adj_t": 63.75374737168313,
       "adj_em": -6.337,
-      "barthag": 0.34098584853947966
+      "barthag": 0.34098584853947966,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "East Carolina",
@@ -2597,7 +4244,14 @@
       "adj_d": 109.54543142079602,
       "adj_t": 69.75199593302895,
       "adj_em": -6.189,
-      "barthag": 0.33877953056539817
+      "barthag": 0.33877953056539817,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Presbyterian",
@@ -2608,7 +4262,14 @@
       "adj_d": 112.02853297983687,
       "adj_t": 67.75880277405128,
       "adj_em": -6.423,
-      "barthag": 0.33647861510901883
+      "barthag": 0.33647861510901883,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Eastern Washington",
@@ -2619,7 +4280,14 @@
       "adj_d": 110.50365857191278,
       "adj_t": 71.39622311992974,
       "adj_em": -6.349,
-      "barthag": 0.3361638623523538
+      "barthag": 0.3361638623523538,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UMKC",
@@ -2630,7 +4298,14 @@
       "adj_d": 113.12549646504766,
       "adj_t": 67.8580644475705,
       "adj_em": -6.737,
-      "barthag": 0.33046188551424377
+      "barthag": 0.33046188551424377,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Jacksonville",
@@ -2641,7 +4316,14 @@
       "adj_d": 114.21664631055049,
       "adj_t": 65.97835861474893,
       "adj_em": -7.189,
-      "barthag": 0.3213336352089045
+      "barthag": 0.3213336352089045,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Longwood",
@@ -2652,7 +4334,14 @@
       "adj_d": 115.23780718058936,
       "adj_t": 71.17107289023765,
       "adj_em": -7.383,
-      "barthag": 0.31833746398991014
+      "barthag": 0.31833746398991014,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Drexel",
@@ -2663,7 +4352,14 @@
       "adj_d": 108.15968556192914,
       "adj_t": 66.91007237824917,
       "adj_em": -6.991,
-      "barthag": 0.3168217879456732
+      "barthag": 0.3168217879456732,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Little Rock",
@@ -2674,7 +4370,14 @@
       "adj_d": 117.02210451135,
       "adj_t": 68.58348107107349,
       "adj_em": -7.817,
-      "barthag": 0.31107581977869764
+      "barthag": 0.31107581977869764,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Long Beach St.",
@@ -2685,7 +4388,14 @@
       "adj_d": 114.64298760443269,
       "adj_t": 65.90334619546078,
       "adj_em": -7.7,
-      "barthag": 0.3101261968860029
+      "barthag": 0.3101261968860029,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Oakland",
@@ -2696,7 +4406,14 @@
       "adj_d": 116.39151285259351,
       "adj_t": 66.9260089276242,
       "adj_em": -7.844,
-      "barthag": 0.30951030202634866
+      "barthag": 0.30951030202634866,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "IU Indy",
@@ -2707,7 +4424,14 @@
       "adj_d": 115.12558110000685,
       "adj_t": 70.36509361401491,
       "adj_em": -7.776,
-      "barthag": 0.30913224754056756
+      "barthag": 0.30913224754056756,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UT Arlington",
@@ -2718,7 +4442,14 @@
       "adj_d": 112.54840519122989,
       "adj_t": 72.30665919118087,
       "adj_em": -7.741,
-      "barthag": 0.30586435858760996
+      "barthag": 0.30586435858760996,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Youngstown St.",
@@ -2729,7 +4460,14 @@
       "adj_d": 110.3258581825732,
       "adj_t": 70.24642734713505,
       "adj_em": -7.605,
-      "barthag": 0.30546880246734676
+      "barthag": 0.30546880246734676,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Abilene Christian",
@@ -2740,7 +4478,14 @@
       "adj_d": 113.40866730031203,
       "adj_t": 67.86978915591158,
       "adj_em": -7.845,
-      "barthag": 0.3048430226523123
+      "barthag": 0.3048430226523123,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Radford",
@@ -2751,7 +4496,14 @@
       "adj_d": 110.07764169968871,
       "adj_t": 67.37290818227973,
       "adj_em": -7.632,
-      "barthag": 0.304431870949402
+      "barthag": 0.304431870949402,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Florida",
@@ -2762,7 +4514,14 @@
       "adj_d": 111.82811147674201,
       "adj_t": 75.1870781734773,
       "adj_em": -7.766,
-      "barthag": 0.304127234296927
+      "barthag": 0.304127234296927,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Milwaukee",
@@ -2773,7 +4532,14 @@
       "adj_d": 114.05220719795193,
       "adj_t": 68.38210689554677,
       "adj_em": -7.969,
-      "barthag": 0.3030205895490186
+      "barthag": 0.3030205895490186,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Montana",
@@ -2784,7 +4550,14 @@
       "adj_d": 108.85361771703035,
       "adj_t": 64.36198811894816,
       "adj_em": -7.619,
-      "barthag": 0.30270765712828424
+      "barthag": 0.30270765712828424,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "South Alabama",
@@ -2795,7 +4568,14 @@
       "adj_d": 114.46317314856452,
       "adj_t": 63.12201408300473,
       "adj_em": -8.077,
-      "barthag": 0.30120967250267267
+      "barthag": 0.30120967250267267,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Fairfield",
@@ -2806,7 +4586,14 @@
       "adj_d": 109.18612947376772,
       "adj_t": 68.04446091281697,
       "adj_em": -7.882,
-      "barthag": 0.2969973570655173
+      "barthag": 0.2969973570655173,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UC Riverside",
@@ -2817,7 +4604,14 @@
       "adj_d": 109.98657317995921,
       "adj_t": 72.06433162807193,
       "adj_em": -7.974,
-      "barthag": 0.2961905759913672
+      "barthag": 0.2961905759913672,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Wofford",
@@ -2828,7 +4622,14 @@
       "adj_d": 116.58451475589777,
       "adj_t": 69.01191609540815,
       "adj_em": -8.613,
-      "barthag": 0.29263924306871136
+      "barthag": 0.29263924306871136,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Bellarmine",
@@ -2839,7 +4640,14 @@
       "adj_d": 115.49725719672955,
       "adj_t": 62.90515421363565,
       "adj_em": -8.551,
-      "barthag": 0.2922207455386016
+      "barthag": 0.2922207455386016,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Utah Tech",
@@ -2850,7 +4658,14 @@
       "adj_d": 112.95328329908611,
       "adj_t": 69.6885129237097,
       "adj_em": -8.56,
-      "barthag": 0.28776426368943325
+      "barthag": 0.28776426368943325,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Louisiana",
@@ -2861,7 +4676,14 @@
       "adj_d": 106.26490950555028,
       "adj_t": 64.0231594224935,
       "adj_em": -8.116,
-      "barthag": 0.28624379364888497
+      "barthag": 0.28624379364888497,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Carolina A&T",
@@ -2872,7 +4694,14 @@
       "adj_d": 111.26561158923681,
       "adj_t": 66.94228827387954,
       "adj_em": -8.523,
-      "barthag": 0.28567860548115614
+      "barthag": 0.28567860548115614,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UMass Lowell",
@@ -2883,7 +4712,14 @@
       "adj_d": 110.11434203429947,
       "adj_t": 66.86728427716181,
       "adj_em": -8.536,
-      "barthag": 0.28334678248163114
+      "barthag": 0.28334678248163114,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Monmouth",
@@ -2894,7 +4730,14 @@
       "adj_d": 107.00714251527461,
       "adj_t": 68.42999972834855,
       "adj_em": -8.406,
-      "barthag": 0.280733498011969
+      "barthag": 0.280733498011969,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Air Force",
@@ -2905,7 +4748,14 @@
       "adj_d": 116.4097030258606,
       "adj_t": 77.35697891467252,
       "adj_em": -9.217,
-      "barthag": 0.27916853978375317
+      "barthag": 0.27916853978375317,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northern Colorado",
@@ -2916,7 +4766,14 @@
       "adj_d": 112.47477494923484,
       "adj_t": 69.37401773887022,
       "adj_em": -8.921,
-      "barthag": 0.2788174830220379
+      "barthag": 0.2788174830220379,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Central Michigan",
@@ -2927,7 +4784,14 @@
       "adj_d": 113.660701372338,
       "adj_t": 70.03882374390743,
       "adj_em": -9.017,
-      "barthag": 0.27877008595054503
+      "barthag": 0.27877008595054503,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "South Dakota",
@@ -2938,7 +4802,14 @@
       "adj_d": 113.98738500387934,
       "adj_t": 67.42487595985327,
       "adj_em": -9.113,
-      "barthag": 0.27724151513650946
+      "barthag": 0.27724151513650946,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Lehigh",
@@ -2949,7 +4820,14 @@
       "adj_d": 110.81473482591089,
       "adj_t": 69.05075302140838,
       "adj_em": -8.863,
-      "barthag": 0.2771611740629854
+      "barthag": 0.2771611740629854,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Southern Miss",
@@ -2960,7 +4838,14 @@
       "adj_d": 113.00948796470712,
       "adj_t": 71.67105917766123,
       "adj_em": -9.237,
-      "barthag": 0.2727701070441767
+      "barthag": 0.2727701070441767,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Indiana St.",
@@ -2971,7 +4856,14 @@
       "adj_d": 110.83437405616493,
       "adj_t": 68.3749824535374,
       "adj_em": -9.085,
-      "barthag": 0.27219545152117686
+      "barthag": 0.27219545152117686,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Lipscomb",
@@ -2982,7 +4874,14 @@
       "adj_d": 115.23650705509979,
       "adj_t": 72.05224704938772,
       "adj_em": -9.484,
-      "barthag": 0.2713715982956751
+      "barthag": 0.2713715982956751,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Northern Kentucky",
@@ -2993,7 +4892,14 @@
       "adj_d": 110.5064172472953,
       "adj_t": 70.23494095048217,
       "adj_em": -9.208,
-      "barthag": 0.26884195005646744
+      "barthag": 0.26884195005646744,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Dartmouth",
@@ -3004,7 +4910,14 @@
       "adj_d": 113.32234442674968,
       "adj_t": 69.1762523248218,
       "adj_em": -9.575,
-      "barthag": 0.2659580161049065
+      "barthag": 0.2659580161049065,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Southeastern Louisiana",
@@ -3015,7 +4928,14 @@
       "adj_d": 113.56728748397106,
       "adj_t": 67.12876228377266,
       "adj_em": -9.629,
-      "barthag": 0.26525234465915787
+      "barthag": 0.26525234465915787,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Bradley",
@@ -3026,7 +4946,14 @@
       "adj_d": 107.7876848093122,
       "adj_t": 64.4805109251714,
       "adj_em": -9.238,
-      "barthag": 0.2630056283025947
+      "barthag": 0.2630056283025947,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Winthrop",
@@ -3037,7 +4964,14 @@
       "adj_d": 117.83036789194296,
       "adj_t": 73.23312790877775,
       "adj_em": -10.119,
-      "barthag": 0.26257156935138
+      "barthag": 0.26257156935138,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Grambling St.",
@@ -3048,7 +4982,14 @@
       "adj_d": 110.19601515299675,
       "adj_t": 68.08085898524563,
       "adj_em": -9.544,
-      "barthag": 0.2607920701373719
+      "barthag": 0.2607920701373719,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "SIU Edwardsville",
@@ -3059,7 +5000,14 @@
       "adj_d": 105.94716666084545,
       "adj_t": 66.75568018805605,
       "adj_em": -9.267,
-      "barthag": 0.25871472705034976
+      "barthag": 0.25871472705034976,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Morehead St.",
@@ -3070,7 +5018,14 @@
       "adj_d": 115.52410108367548,
       "adj_t": 65.50770150025836,
       "adj_em": -10.2,
-      "barthag": 0.2567321179870082
+      "barthag": 0.2567321179870082,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "LIU",
@@ -3081,7 +5036,14 @@
       "adj_d": 109.98444411139,
       "adj_t": 69.4506368559411,
       "adj_em": -9.716,
-      "barthag": 0.25662524603307296
+      "barthag": 0.25662524603307296,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Nebraska Omaha",
@@ -3092,7 +5054,14 @@
       "adj_d": 110.11416991726183,
       "adj_t": 67.80146074246423,
       "adj_em": -9.779,
-      "barthag": 0.2554989841036012
+      "barthag": 0.2554989841036012,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UTSA",
@@ -3103,7 +5072,14 @@
       "adj_d": 115.67219043494002,
       "adj_t": 69.64125259975901,
       "adj_em": -10.315,
-      "barthag": 0.25462182694820235
+      "barthag": 0.25462182694820235,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Dakota",
@@ -3114,7 +5090,14 @@
       "adj_d": 113.61258255428332,
       "adj_t": 69.63607116883524,
       "adj_em": -10.457,
-      "barthag": 0.24779025867394386
+      "barthag": 0.24779025867394386,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cal Baptist",
@@ -3125,7 +5108,14 @@
       "adj_d": 113.07943794636758,
       "adj_t": 65.89492169930124,
       "adj_em": -10.486,
-      "barthag": 0.2461702797778079
+      "barthag": 0.2461702797778079,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Brown",
@@ -3136,7 +5126,14 @@
       "adj_d": 109.48067106165087,
       "adj_t": 67.55260717587815,
       "adj_em": -10.451,
-      "barthag": 0.23980043090387515
+      "barthag": 0.23980043090387515,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "VMI",
@@ -3147,7 +5144,14 @@
       "adj_d": 112.34910519100603,
       "adj_t": 68.62091204287626,
       "adj_em": -10.791,
-      "barthag": 0.23844314144120377
+      "barthag": 0.23844314144120377,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Stetson",
@@ -3158,7 +5162,14 @@
       "adj_d": 117.75267179315844,
       "adj_t": 67.87282195482224,
       "adj_em": -11.357,
-      "barthag": 0.23751696147639198
+      "barthag": 0.23751696147639198,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Lindenwood",
@@ -3169,7 +5180,14 @@
       "adj_d": 108.51277921304732,
       "adj_t": 70.81964377056863,
       "adj_em": -10.532,
-      "barthag": 0.23612298129122028
+      "barthag": 0.23612298129122028,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Southeast Missouri St.",
@@ -3180,7 +5198,14 @@
       "adj_d": 114.52291661705166,
       "adj_t": 68.94571871703417,
       "adj_em": -11.285,
-      "barthag": 0.23272932794348455
+      "barthag": 0.23272932794348455,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Fairleigh Dickinson",
@@ -3191,7 +5216,14 @@
       "adj_d": 112.95146030705996,
       "adj_t": 67.19581399847928,
       "adj_em": -11.265,
-      "barthag": 0.23001713313950753
+      "barthag": 0.23001713313950753,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Eastern Kentucky",
@@ -3202,7 +5234,14 @@
       "adj_d": 113.78166229749068,
       "adj_t": 68.19666140360786,
       "adj_em": -11.377,
-      "barthag": 0.22943750140105085
+      "barthag": 0.22943750140105085,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Lafayette",
@@ -3213,7 +5252,14 @@
       "adj_d": 112.17872336828242,
       "adj_t": 68.04799699414014,
       "adj_em": -11.372,
-      "barthag": 0.22632370264765514
+      "barthag": 0.22632370264765514,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Robert Morris",
@@ -3224,7 +5270,14 @@
       "adj_d": 108.43050842990218,
       "adj_t": 66.34347834953464,
       "adj_em": -11.018,
-      "barthag": 0.22578956652169482
+      "barthag": 0.22578956652169482,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UNC Greensboro",
@@ -3235,7 +5288,14 @@
       "adj_d": 115.47295460599531,
       "adj_t": 67.1225773855601,
       "adj_em": -11.748,
-      "barthag": 0.2254949581156212
+      "barthag": 0.2254949581156212,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Marist",
@@ -3246,7 +5306,14 @@
       "adj_d": 106.41375991433989,
       "adj_t": 65.26559827819864,
       "adj_em": -10.909,
-      "barthag": 0.22376068771217958
+      "barthag": 0.22376068771217958,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Southern Utah",
@@ -3257,7 +5324,14 @@
       "adj_d": 115.48259391385648,
       "adj_t": 68.07203006959645,
       "adj_em": -12.175,
-      "barthag": 0.21733756593659134
+      "barthag": 0.21733756593659134,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Quinnipiac",
@@ -3268,7 +5342,14 @@
       "adj_d": 112.81135417060739,
       "adj_t": 68.49344181229098,
       "adj_em": -11.913,
-      "barthag": 0.21696457974952685
+      "barthag": 0.21696457974952685,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Charleston Southern",
@@ -3279,7 +5360,14 @@
       "adj_d": 112.57576228140505,
       "adj_t": 70.64206938053648,
       "adj_em": -12.041,
-      "barthag": 0.21401971806772466
+      "barthag": 0.21401971806772466,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Alabama A&M",
@@ -3290,7 +5378,14 @@
       "adj_d": 114.20353171666028,
       "adj_t": 66.38410782842475,
       "adj_em": -12.345,
-      "barthag": 0.21154779372332747
+      "barthag": 0.21154779372332747,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Prairie View A&M",
@@ -3301,7 +5396,14 @@
       "adj_d": 112.35977444604988,
       "adj_t": 68.53151775653623,
       "adj_em": -12.231,
-      "barthag": 0.2099344729725458
+      "barthag": 0.2099344729725458,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Alabama",
@@ -3312,7 +5414,14 @@
       "adj_d": 116.32352693227926,
       "adj_t": 71.72575330145159,
       "adj_em": -12.682,
-      "barthag": 0.20956822736341438
+      "barthag": 0.20956822736341438,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UNC Asheville",
@@ -3323,7 +5432,14 @@
       "adj_d": 113.55028080553464,
       "adj_t": 67.42211897719763,
       "adj_em": -12.459,
-      "barthag": 0.2080762964238073
+      "barthag": 0.2080762964238073,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "New Orleans",
@@ -3334,7 +5450,14 @@
       "adj_d": 117.37203278948284,
       "adj_t": 69.34891413082991,
       "adj_em": -12.88,
-      "barthag": 0.2080423842365131
+      "barthag": 0.2080423842365131,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Weber St.",
@@ -3345,7 +5468,14 @@
       "adj_d": 115.83840022469454,
       "adj_t": 72.49973134255832,
       "adj_em": -12.72,
-      "barthag": 0.2078895521329652
+      "barthag": 0.2078895521329652,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Georgia Southern",
@@ -3356,7 +5486,14 @@
       "adj_d": 113.26689597532206,
       "adj_t": 72.34262097986245,
       "adj_em": -12.542,
-      "barthag": 0.20593298437289076
+      "barthag": 0.20593298437289076,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Purdue Fort Wayne",
@@ -3367,7 +5504,14 @@
       "adj_d": 115.41719530844648,
       "adj_t": 67.14860481431695,
       "adj_em": -12.851,
-      "barthag": 0.204636855685076
+      "barthag": 0.204636855685076,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Bryant",
@@ -3378,7 +5522,14 @@
       "adj_d": 112.07672289038882,
       "adj_t": 65.43581818180523,
       "adj_em": -12.499,
-      "barthag": 0.2042628210745183
+      "barthag": 0.2042628210745183,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Missouri St.",
@@ -3389,7 +5540,14 @@
       "adj_d": 109.3406859998679,
       "adj_t": 66.69053405273696,
       "adj_em": -12.218,
-      "barthag": 0.20381124920043098
+      "barthag": 0.20381124920043098,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "New Hampshire",
@@ -3400,7 +5558,14 @@
       "adj_d": 107.63678085382692,
       "adj_t": 67.71133626400143,
       "adj_em": -12.033,
-      "barthag": 0.20370324258409322
+      "barthag": 0.20370324258409322,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Southern",
@@ -3411,7 +5576,14 @@
       "adj_d": 115.41271653990407,
       "adj_t": 72.75000228943837,
       "adj_em": -12.946,
-      "barthag": 0.20290199790650698
+      "barthag": 0.20290199790650698,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Idaho St.",
@@ -3422,7 +5594,14 @@
       "adj_d": 115.14176383553702,
       "adj_t": 67.55356193532141,
       "adj_em": -12.95,
-      "barthag": 0.20228727874731586
+      "barthag": 0.20228727874731586,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "East Texas A&M",
@@ -3433,7 +5612,14 @@
       "adj_d": 115.31424849009687,
       "adj_t": 67.81402249486159,
       "adj_em": -13.004,
-      "barthag": 0.20165723232072957
+      "barthag": 0.20165723232072957,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "West Georgia",
@@ -3444,7 +5630,14 @@
       "adj_d": 114.01447541066392,
       "adj_t": 72.73651610342559,
       "adj_em": -13.086,
-      "barthag": 0.19749503907704777
+      "barthag": 0.19749503907704777,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Mercyhurst",
@@ -3455,7 +5648,14 @@
       "adj_d": 112.04685684132092,
       "adj_t": 65.32430269058356,
       "adj_em": -12.915,
-      "barthag": 0.19649469929304195
+      "barthag": 0.19649469929304195,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Hampton",
@@ -3466,7 +5666,14 @@
       "adj_d": 111.00817528458379,
       "adj_t": 66.88433554785229,
       "adj_em": -12.818,
-      "barthag": 0.19607010282637355
+      "barthag": 0.19607010282637355,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Jackson St.",
@@ -3477,7 +5684,14 @@
       "adj_d": 111.51748999913933,
       "adj_t": 70.21274404756677,
       "adj_em": -12.999,
-      "barthag": 0.19383328891708107
+      "barthag": 0.19383328891708107,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Bucknell",
@@ -3488,7 +5702,14 @@
       "adj_d": 111.61878011899296,
       "adj_t": 66.40597695522916,
       "adj_em": -13.095,
-      "barthag": 0.1923089675013604
+      "barthag": 0.1923089675013604,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Ball St.",
@@ -3499,7 +5720,14 @@
       "adj_d": 111.98671400275953,
       "adj_t": 65.95025068818694,
       "adj_em": -13.155,
-      "barthag": 0.19200368943147225
+      "barthag": 0.19200368943147225,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Alabama St.",
@@ -3510,7 +5738,14 @@
       "adj_d": 114.90884123403379,
       "adj_t": 67.3157501659075,
       "adj_em": -13.681,
-      "barthag": 0.1887961722790367
+      "barthag": 0.1887961722790367,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Binghamton",
@@ -3521,7 +5756,14 @@
       "adj_d": 115.66506230212843,
       "adj_t": 65.89692362430638,
       "adj_em": -13.867,
-      "barthag": 0.18715618081411364
+      "barthag": 0.18715618081411364,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Louisiana Monroe",
@@ -3532,7 +5774,14 @@
       "adj_d": 114.19223116717185,
       "adj_t": 67.95671060680968,
       "adj_em": -13.783,
-      "barthag": 0.18554576145277524
+      "barthag": 0.18554576145277524,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Cleveland St.",
@@ -3543,7 +5792,14 @@
       "adj_d": 115.83361868169177,
       "adj_t": 67.72282353758646,
       "adj_em": -13.983,
-      "barthag": 0.18550912294840066
+      "barthag": 0.18550912294840066,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Manhattan",
@@ -3554,7 +5810,14 @@
       "adj_d": 115.29750800281221,
       "adj_t": 68.17065861479426,
       "adj_em": -14.102,
-      "barthag": 0.1823862276910531
+      "barthag": 0.1823862276910531,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Sacred Heart",
@@ -3565,7 +5828,14 @@
       "adj_d": 120.55581968105918,
       "adj_t": 68.3574359102852,
       "adj_em": -15.045,
-      "barthag": 0.17756529475734317
+      "barthag": 0.17756529475734317,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Detroit Mercy",
@@ -3576,7 +5846,14 @@
       "adj_d": 117.16926367676959,
       "adj_t": 69.91509286516347,
       "adj_em": -14.951,
-      "barthag": 0.1722444118522942
+      "barthag": 0.1722444118522942,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Southern Indiana",
@@ -3587,7 +5864,14 @@
       "adj_d": 112.25732054131555,
       "adj_t": 68.1419015299492,
       "adj_em": -14.459,
-      "barthag": 0.1699904760554036
+      "barthag": 0.1699904760554036,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "UMBC",
@@ -3598,7 +5882,14 @@
       "adj_d": 107.92680947711034,
       "adj_t": 71.45974284560633,
       "adj_em": -13.961,
-      "barthag": 0.16895441856097126
+      "barthag": 0.16895441856097126,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "South Carolina St.",
@@ -3609,7 +5900,14 @@
       "adj_d": 109.06747735416991,
       "adj_t": 71.13152808012586,
       "adj_em": -14.208,
-      "barthag": 0.16727563089105954
+      "barthag": 0.16727563089105954,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Chicago St.",
@@ -3620,7 +5918,14 @@
       "adj_d": 112.88908067162672,
       "adj_t": 66.19293739869634,
       "adj_em": -14.791,
-      "barthag": 0.16589397549692375
+      "barthag": 0.16589397549692375,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Le Moyne",
@@ -3631,7 +5936,14 @@
       "adj_d": 112.92900718551546,
       "adj_t": 68.28110652473005,
       "adj_em": -14.869,
-      "barthag": 0.16471503743372695
+      "barthag": 0.16471503743372695,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Niagara",
@@ -3642,7 +5954,14 @@
       "adj_d": 116.93546612504116,
       "adj_t": 70.78237243419473,
       "adj_em": -15.443,
-      "barthag": 0.1639848382162962
+      "barthag": 0.1639848382162962,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Delaware St.",
@@ -3653,7 +5972,14 @@
       "adj_d": 113.23712398947646,
       "adj_t": 67.5946898384869,
       "adj_em": -14.994,
-      "barthag": 0.16335142578751194
+      "barthag": 0.16335142578751194,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Incarnate Word",
@@ -3664,7 +5990,14 @@
       "adj_d": 110.10744288369995,
       "adj_t": 68.10138182394164,
       "adj_em": -14.641,
-      "barthag": 0.16235034607811935
+      "barthag": 0.16235034607811935,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Stonehill",
@@ -3675,7 +6008,14 @@
       "adj_d": 111.80250327532261,
       "adj_t": 67.70404691622004,
       "adj_em": -14.877,
-      "barthag": 0.16218235013031346
+      "barthag": 0.16218235013031346,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "The Citadel",
@@ -3686,7 +6026,14 @@
       "adj_d": 115.45240415122113,
       "adj_t": 65.6558859645174,
       "adj_em": -15.725,
-      "barthag": 0.1565860731604586
+      "barthag": 0.1565860731604586,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Saint Peter's",
@@ -3697,7 +6044,14 @@
       "adj_d": 110.14458589457982,
       "adj_t": 63.25994841855186,
       "adj_em": -15.628,
-      "barthag": 0.14683088555117282
+      "barthag": 0.14683088555117282,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Nicholls St.",
@@ -3708,7 +6062,14 @@
       "adj_d": 113.20341060608254,
       "adj_t": 69.84876401019629,
       "adj_em": -16.228,
-      "barthag": 0.1443794422692126
+      "barthag": 0.1443794422692126,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Mississippi Valley St.",
@@ -3719,7 +6080,14 @@
       "adj_d": 112.19856274568568,
       "adj_t": 66.87645532164728,
       "adj_em": -16.298,
-      "barthag": 0.14123418345140598
+      "barthag": 0.14123418345140598,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Maine",
@@ -3730,7 +6098,14 @@
       "adj_d": 111.36748828180218,
       "adj_t": 67.71690570325914,
       "adj_em": -16.222,
-      "barthag": 0.14058970907737364
+      "barthag": 0.14058970907737364,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Albany",
@@ -3741,7 +6116,14 @@
       "adj_d": 113.81705365751677,
       "adj_t": 69.81406031034943,
       "adj_em": -16.731,
-      "barthag": 0.1384238447130191
+      "barthag": 0.1384238447130191,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Gardner Webb",
@@ -3752,7 +6134,14 @@
       "adj_d": 117.97912608614544,
       "adj_t": 66.85132910098538,
       "adj_em": -17.387,
-      "barthag": 0.13781808266212586
+      "barthag": 0.13781808266212586,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Texas Southern",
@@ -3763,7 +6152,14 @@
       "adj_d": 113.52429856010366,
       "adj_t": 72.85634557282867,
       "adj_em": -16.974,
-      "barthag": 0.13441307533036026
+      "barthag": 0.13441307533036026,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Western Illinois",
@@ -3774,7 +6170,14 @@
       "adj_d": 111.18490751480394,
       "adj_t": 65.75274590178398,
       "adj_em": -16.654,
-      "barthag": 0.13400134002465908
+      "barthag": 0.13400134002465908,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Army",
@@ -3785,7 +6188,14 @@
       "adj_d": 115.72541113859087,
       "adj_t": 65.38822736151138,
       "adj_em": -17.422,
-      "barthag": 0.13280925151353837
+      "barthag": 0.13280925151353837,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "NJIT",
@@ -3796,7 +6206,14 @@
       "adj_d": 111.36380592901631,
       "adj_t": 69.74892888423072,
       "adj_em": -16.936,
-      "barthag": 0.13043130818037169
+      "barthag": 0.13043130818037169,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Norfolk St.",
@@ -3807,7 +6224,14 @@
       "adj_d": 117.0336834902638,
       "adj_t": 68.06839965757698,
       "adj_em": -17.877,
-      "barthag": 0.1294023334919023
+      "barthag": 0.1294023334919023,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Central Connecticut",
@@ -3818,7 +6242,14 @@
       "adj_d": 112.48117238788635,
       "adj_t": 63.584579614396745,
       "adj_em": -17.209,
-      "barthag": 0.12903528493456912
+      "barthag": 0.12903528493456912,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Wagner",
@@ -3829,7 +6260,14 @@
       "adj_d": 111.05682818031923,
       "adj_t": 65.02727923611039,
       "adj_em": -17.199,
-      "barthag": 0.1261988483734927
+      "barthag": 0.1261988483734927,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Navy",
@@ -3840,7 +6278,14 @@
       "adj_d": 114.58348559741556,
       "adj_t": 63.93417033127331,
       "adj_em": -17.91,
-      "barthag": 0.12405788283211626
+      "barthag": 0.12405788283211626,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "West Florida",
@@ -3851,7 +6296,14 @@
       "adj_d": 118.8588236983309,
       "adj_t": 65.52283089152567,
       "adj_em": -18.781,
-      "barthag": 0.12154573620565606
+      "barthag": 0.12154573620565606,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Coppin St.",
@@ -3862,7 +6314,14 @@
       "adj_d": 112.11926582944108,
       "adj_t": 66.68131072232289,
       "adj_em": -17.89,
-      "barthag": 0.11930316653872718
+      "barthag": 0.11930316653872718,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Mount St. Mary's",
@@ -3873,7 +6332,14 @@
       "adj_d": 113.35823680610216,
       "adj_t": 68.22580374713449,
       "adj_em": -18.105,
-      "barthag": 0.11908003943498094
+      "barthag": 0.11908003943498094,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "USC Upstate",
@@ -3884,7 +6350,14 @@
       "adj_d": 113.3697914385704,
       "adj_t": 68.65910782023353,
       "adj_em": -18.257,
-      "barthag": 0.11718574894630518
+      "barthag": 0.11718574894630518,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Eastern Illinois",
@@ -3895,7 +6368,14 @@
       "adj_d": 117.91587820536361,
       "adj_t": 65.55881148412575,
       "adj_em": -19.057,
-      "barthag": 0.11637799643500005
+      "barthag": 0.11637799643500005,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "New Haven",
@@ -3906,7 +6386,14 @@
       "adj_d": 111.34001122045353,
       "adj_t": 64.9467058011228,
       "adj_em": -18.085,
-      "barthag": 0.11523036533961449
+      "barthag": 0.11523036533961449,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Loyola MD",
@@ -3917,7 +6404,14 @@
       "adj_d": 113.22202507099001,
       "adj_t": 66.52378028391631,
       "adj_em": -19.035,
-      "barthag": 0.10747747344003873
+      "barthag": 0.10747747344003873,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "North Carolina Central",
@@ -3928,7 +6422,14 @@
       "adj_d": 114.52491331908237,
       "adj_t": 67.74864414131395,
       "adj_em": -19.778,
-      "barthag": 0.10154012383251361
+      "barthag": 0.10154012383251361,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Holy Cross",
@@ -3939,7 +6440,14 @@
       "adj_d": 113.3450354438078,
       "adj_t": 70.5144395219519,
       "adj_em": -19.604,
-      "barthag": 0.10120413827197797
+      "barthag": 0.10120413827197797,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Canisius",
@@ -3950,7 +6458,14 @@
       "adj_d": 119.80296617888246,
       "adj_t": 68.8944446057002,
       "adj_em": -22.134,
-      "barthag": 0.08713745722415078
+      "barthag": 0.08713745722415078,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Rider",
@@ -3961,7 +6476,14 @@
       "adj_d": 119.84877320230743,
       "adj_t": 67.26326415658632,
       "adj_em": -23.064,
-      "barthag": 0.07885474627967423
+      "barthag": 0.07885474627967423,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Morgan St.",
@@ -3972,7 +6494,14 @@
       "adj_d": 117.51941619190438,
       "adj_t": 70.75011895619068,
       "adj_em": -22.735,
-      "barthag": 0.07780705661525122
+      "barthag": 0.07780705661525122,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Alcorn St.",
@@ -3983,7 +6512,14 @@
       "adj_d": 119.22334601302327,
       "adj_t": 74.20003090534402,
       "adj_em": -23.74,
-      "barthag": 0.07218870717270875
+      "barthag": 0.07218870717270875,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Florida A&M",
@@ -3994,7 +6530,14 @@
       "adj_d": 115.53394838490867,
       "adj_t": 70.41297101062021,
       "adj_em": -24.647,
-      "barthag": 0.059554647452835965
+      "barthag": 0.059554647452835965,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Maryland Eastern Shore",
@@ -4005,7 +6548,14 @@
       "adj_d": 113.44566149937566,
       "adj_t": 63.9529595968948,
       "adj_em": -29.181,
-      "barthag": 0.031688305768777625
+      "barthag": 0.031688305768777625,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     },
     {
       "team": "Arkansas Pine Bluff",
@@ -4016,7 +6566,14 @@
       "adj_d": 119.64914350087963,
       "adj_t": 71.2338402063656,
       "adj_em": -30.941,
-      "barthag": 0.031041762580665454
+      "barthag": 0.031041762580665454,
+      "orb_pct": null,
+      "drb_pct": null,
+      "tov_pct": null,
+      "tov_pct_def": null,
+      "ftr": null,
+      "ftr_def": null,
+      "four_factors_available": false
     }
   ]
 }
