@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Archive ESPN men's college basketball schedules, scores and DraftKings odds."""
-import json,os
+import json,os,unicodedata
 from datetime import datetime,timedelta,timezone
 from urllib.parse import urlencode
 from urllib.request import Request,urlopen
@@ -70,7 +70,7 @@ def main():
  try:
   rating_rows=json.load(open("data/teams.json",encoding="utf-8")).get("teams",[])
  except Exception:rating_rows=[]
- def norm(s):return "".join(ch.lower() for ch in str(s or "") if ch.isalnum())
+ def norm(s):return "".join(ch.lower() for ch in unicodedata.normalize("NFKD",str(s or "")) if ch.isalnum() and not unicodedata.combining(ch))
  aliases={
   "miamihurricanes":"Miami FL",
   "miamiohredhawks":"Miami OH",
