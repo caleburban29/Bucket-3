@@ -5,6 +5,8 @@ name: Refresh Bucket Bets Data
   push:
     paths:
       - 'data/torvik.csv'
+      - 'data/torvik_four_factors.csv'
+      - 'scripts/download_four_factors.py'
       - 'scripts/refresh_data.py'
       - '.github/workflows/refresh-data.yml'
 
@@ -23,11 +25,14 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Convert Torvik CSV to website JSON
+      - name: Download current-season Torvik four factors
+        run: python scripts/download_four_factors.py
+
+      - name: Convert Torvik CSVs to website JSON
         run: python scripts/refresh_data.py
 
       - name: Save updated website data
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'Update Bucket Bets team ratings'
-          file_pattern: data/teams.json
+          file_pattern: data/teams.json data/torvik_four_factors.csv
