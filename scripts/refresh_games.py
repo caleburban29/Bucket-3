@@ -95,15 +95,13 @@ def main():
   if not cs:continue
   c=cs[0];cid=str(c.get("id") or eid);a=team(c,"away");h=team(c,"home")
   if a["name"]=="Unknown" or h["name"]=="Unknown":continue
-  if not rating(a["name"]) or not rating(h["name"]):
-   print("Skipping non-Division-I or unmatched team:",a["name"],"at",h["name"]);continue
   st=e.get("status") or {};typ=st.get("type") or {};state=typ.get("state") or "pre";o=getodds(eid,cid,c.get("odds",[]));oldg=prior.get(eid,{});now=datetime.now(timezone.utc).isoformat()
   model=projection(a,h)
   first=oldg.get("first_snapshot") or {"captured_at":now,"is_pregame":state=="pre","odds":o,"model_projection":model,"away":a,"home":h}
   snaps=oldg.get("snapshots",[])
   if not snaps or snaps[-1].get("status")!=state or snaps[-1].get("odds")!=o:snaps.append({"captured_at":now,"status":state,"odds":o,"model_projection":model})
   games.append({"id":eid,"date":e.get("date"),"name":e.get("name"),"short_name":e.get("shortName"),"season":(e.get("season") or {}).get("year"),"venue":(c.get("venue") or {}).get("fullName"),"status":{"state":state,"name":typ.get("name"),"detail":typ.get("shortDetail") or typ.get("detail")},"away":a,"home":h,"odds":o,"model_projection":model,"has_qualifying_pick":oldg.get("has_qualifying_pick",False),"first_snapshot":first,"snapshots":snaps[-100:],"updated_at":now})
- ids={g["id"] for g in games};games.extend(g for k,g in prior.items() if k not in ids);games.sort(key=lambda g:(g.get("date") or "",g.get("id") or ""))
+ ids={g["id"] for g in games};active_dates=set(dates);games.extend(g for k,g in prior.items() if k not in ids and (g.get("date") or "")[:10].replace("-","") not in active_dates);games.sort(key=lambda g:(g.get("date") or "",g.get("id") or ""))
  out={"source":"ESPN scoreboard + ESPN odds API (DraftKings only)","updated_at":datetime.now(ET).isoformat(),"date_window":dates,"game_count":len(games),"games":games}
  tmp=OUT+".tmp"
  with open(tmp,"w",encoding="utf-8") as f:json.dump(out,f,ensure_ascii=False,separators=(",",":"))
