@@ -24,9 +24,9 @@ async function loadData(){
     if(!res.ok) throw new Error('No published data');
     const json=await res.json();
     if(!Array.isArray(json.teams)||!json.teams.length) throw new Error('Empty data');
-    teams=json.teams; bbBuildPercentiles(); document.getElementById('updatedAt').textContent=`UPDATED · ${json.updated_at||'TIME UNKNOWN'}`;
+    teams=json.teams;  document.getElementById('updatedAt').textContent=`UPDATED · ${json.updated_at||'TIME UNKNOWN'}`;
   }catch(e){
-    teams=demoTeams.map(x=>({...x})); bbBuildPercentiles();
+    teams=demoTeams.map(x=>({...x})); 
     document.getElementById('updatedAt').textContent='DATA STATUS · DEMO DATA';
   }
   render();
@@ -90,11 +90,11 @@ function bbRating(name){let n=bbNorm(name);return teams.find(t=>bbNorm(t.team)==
 function bbModel(a,b){
   if(!a||!b)return null;
   const categories=[
-    {key:'offense',label:'Adjusted offensive efficiency',detail:'AdjO · points scored per 100 possessions · higher is better',field:'adj_o',suffix:'',higher:true,a:Number(a.adj_o),b:Number(b.adj_o)},
-    {key:'defense',label:'Adjusted defensive efficiency',detail:'AdjD · points allowed per 100 possessions · lower is better',field:'adj_d',suffix:'',higher:false,a:Number(a.adj_d),b:Number(b.adj_d)},
-    {key:'orb',label:'Offensive rebounding',detail:'ORB% · percentage of available offensive rebounds secured · higher is better',field:'orb_pct',suffix:'%',higher:true,a:Number(a.orb_pct),b:Number(b.orb_pct)},
-    {key:'turnovers',label:'Turnover rate',detail:'TO% · percentage of possessions ending in a turnover · lower is better',field:'tov_pct',suffix:'%',higher:false,a:Number(a.tov_pct),b:Number(b.tov_pct)},
-    {key:'ftr',label:'Free-throw rate',detail:'FTR · free-throw attempts relative to field-goal attempts · higher is better',field:'ftr',suffix:'%',higher:true,a:Number(a.ftr),b:Number(b.ftr)}
+    {key:'offense',label:'Adjusted offensive efficiency',detail:'AdjO · points scored per 100 possessions · higher is better',field:'adj_o',suffix:'',higher:true,a:a.adj_o==null?NaN:Number(a.adj_o),b:b.adj_o==null?NaN:Number(b.adj_o)},
+    {key:'defense',label:'Adjusted defensive efficiency',detail:'AdjD · points allowed per 100 possessions · lower is better',field:'adj_d',suffix:'',higher:false,a:a.adj_d==null?NaN:Number(a.adj_d),b:b.adj_d==null?NaN:Number(b.adj_d)},
+    {key:'orb',label:'Offensive rebounding',detail:'ORB% · percentage of available offensive rebounds secured · higher is better',field:'orb_pct',suffix:'%',higher:true,a:a.orb_pct==null?NaN:Number(a.orb_pct),b:b.orb_pct==null?NaN:Number(b.orb_pct)},
+    {key:'turnovers',label:'Turnover rate',detail:'TO% · percentage of possessions ending in a turnover · lower is better',field:'tov_pct',suffix:'%',higher:false,a:a.tov_pct==null?NaN:Number(a.tov_pct),b:b.tov_pct==null?NaN:Number(b.tov_pct)},
+    {key:'ftr',label:'Free-throw rate',detail:'FTR · free-throw attempts relative to field-goal attempts · higher is better',field:'ftr',suffix:'%',higher:true,a:a.ftr==null?NaN:Number(a.ftr),b:b.ftr==null?NaN:Number(b.ftr)}
   ];
   categories.forEach(x=>{
     const valid=Number.isFinite(x.a)&&Number.isFinite(x.b);
@@ -121,7 +121,7 @@ function bbRender(){
  document.getElementById('oddsStatus').textContent='DraftKings lines available for '+list.filter(g=>g.odds?.available).length+' of '+list.length;
  if(!list.length){host.innerHTML='<div class="empty-state board-empty"><b>NO ESPN GAMES FOUND FOR THIS DATE</b><p>Choose another date or wait for the next refresh.</p></div>';return;}
  host.innerHTML=list.map(g=>{let p=bbProj(g),o=g.odds||{},a=g.away||{},h=g.home||{},s=g.status?.state||'pre',status=s==='post'?'FINAL':s==='in'?(g.status?.detail||'LIVE'):(g.status?.detail||bbTime(g.date)),logo=t=>t.logo?'<img class="team-logo" src="'+esc(t.logo)+'" alt="" loading="lazy">':'';
- return '<article class="game-card"><div class="game-card-top"><span>'+esc(g.short_name||g.name||'College Basketball')+'</span><span class="game-state '+(s==='in'?'is-live':'')+'">'+esc(status)+'</span></div><div class="game-card-main"><div class="game-team">'+logo(a)+'<b>'+esc(a.name)+'</b><strong>'+esc(a.score??'')+'</strong></div><div class="game-team">'+logo(h)+'<b>'+esc(h.name)+'</b><strong>'+esc(h.score??'')+'</strong></div></div><div class="game-card-bottom"><div><small>TIP · '+esc(bbTime(g.date))+'</small><small>MODEL SCORE · '+(p?Math.round(p.away)+' – '+Math.round(p.home):'Ratings n/a')+'</small><small>5-CATEGORY · '+(p&&p.model.complete?fmt(p.model.ratingA)+' / '+fmt(p.model.ratingB):'DATA N/A')+'</small></div><div class="market-lines"><span><small>SPREAD</small><b>'+esc(o.available?(o.spread_details||o.home_spread):'—')+'</b></span><span><small>TOTAL</small><b>'+esc(o.available?(o.total??'—'):'—')+'</b></span><span><small>ML A/H</small><b>'+esc(o.available?((o.away_moneyline||'')+' / '+(o.home_moneyline||'')):'—')+'</b></span></div></div><details class="game-model-details"><summary>EXPAND CATEGORY BREAKDOWN <span>5 CATEGORIES · 20% EACH</span></summary>'+(p?bbRatingMarkup(p.model,p.teamA,p.teamB):'<div class="model-unavailable">Torvik team ratings unavailable for one or both teams.</div>')+'</details></article>';}).join('');
+ return '<article class="game-card"><div class="game-card-top"><span>'+esc(g.short_name||g.name||'College Basketball')+'</span><span class="game-state '+(s==='in'?'is-live':'')+'">'+esc(status)+'</span></div><div class="game-card-main"><div class="game-team">'+logo(a)+'<b>'+esc(a.name)+'</b><strong>'+esc(a.score??'')+'</strong></div><div class="game-team">'+logo(h)+'<b>'+esc(h.name)+'</b><strong>'+esc(h.score??'')+'</strong></div></div><div class="game-card-bottom"><div><small>TIP · '+esc(bbTime(g.date))+'</small><small>MODEL SCORE · '+(p?Math.round(p.away)+' – '+Math.round(p.home):'Ratings n/a')+'</small><small>CATEGORY VALUES · '+(p?'5 METRICS BELOW':'RATINGS N/A')+'</small></div><div class="market-lines"><span><small>SPREAD</small><b>'+esc(o.available?(o.spread_details||o.home_spread):'—')+'</b></span><span><small>TOTAL</small><b>'+esc(o.available?(o.total??'—'):'—')+'</b></span><span><small>ML A/H</small><b>'+esc(o.available?((o.away_moneyline||'')+' / '+(o.home_moneyline||'')):'—')+'</b></span></div></div><details class="game-model-details"><summary>EXPAND CATEGORY BREAKDOWN <span>5 CATEGORIES · 20% EACH</span></summary>'+(p?bbRatingMarkup(p.model,p.teamA,p.teamB):'<div class="model-unavailable">Torvik team ratings unavailable for one or both teams.</div>')+'</details></article>';}).join('');
 }
 function bbDatabase(){
  let q=document.getElementById('gameSearch').value.toLowerCase(),list=bbGames.filter(g=>((g.away?.name||'')+' '+(g.home?.name||'')).toLowerCase().includes(q)).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
