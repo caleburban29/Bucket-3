@@ -59,7 +59,7 @@ def main():
  os.makedirs("data",exist_ok=True);today=datetime.now(ET).date()
  dates=[(today+timedelta(days=i)).strftime("%Y%m%d") for i in (-1,0,1,2)];events={}
  for d in dates:
-  data=get(BASE+"?"+urlencode({"dates":d,"groups":100,"limit":500}));rows=data.get("events")
+  data=get(BASE+"?"+urlencode({"dates":d,"groups":50,"limit":500}));rows=data.get("events")
   if not isinstance(rows,list):raise RuntimeError("Unexpected ESPN scoreboard response: "+d)
   for e in rows:
    if e.get("id"):events[str(e["id"])]=e
