@@ -66,17 +66,33 @@ def main():
   print("ESPN",d,len(rows),"games")
  if not events:raise RuntimeError("ESPN returned zero games; refusing to overwrite archive")
  old=json.load(open(OUT,encoding="utf-8")) if os.path.exists(OUT) else {"games":[]}
- prior={str(g["id"]):g for g in old.get("games",[]) if g.get("id")};games=[]
+ prior={str(g["id"]):g for g in old.get("games",[]) if g.get("id")}
+ try:
+  rating_rows=json.load(open("data/teams.json",encoding="utf-8")).get("teams",[])
+ except Exception:rating_rows=[]
+ def norm(s):return "".join(ch.lower() for ch in str(s or "") if ch.isalnum())
+ def rating(name):
+  n=norm(name)
+  return next((t for t in rating_rows if norm(t.get("team"))==n),None) or next((t for t in rating_rows if n and (n in norm(t.get("team")) or norm(t.get("team")) in n)),None)
+ def projection(a,h):
+  ra,rh=rating(a.get("name")),rating(h.get("name"))
+  if not ra or not rh:return None
+  pace=(float(ra.get("adj_t",0))+float(rh.get("adj_t",0)))/2
+  pa=((float(ra.get("adj_o",0))+float(rh.get("adj_d",0)))/2)*pace/100
+  ph=((float(rh.get("adj_o",0))+float(ra.get("adj_d",0)))/2)*pace/100
+  return {"away_points":round(pa,2),"home_points":round(ph,2),"projected_total":round(pa+ph,2),"home_margin":round(ph-pa,2),"source":"Torvik adjusted efficiency baseline"}
+ games=[]
  for eid,e in events.items():
   cs=e.get("competitions") or []
   if not cs:continue
   c=cs[0];cid=str(c.get("id") or eid);a=team(c,"away");h=team(c,"home")
   if a["name"]=="Unknown" or h["name"]=="Unknown":continue
   st=e.get("status") or {};typ=st.get("type") or {};state=typ.get("state") or "pre";o=getodds(eid,cid,c.get("odds",[]));oldg=prior.get(eid,{});now=datetime.now(timezone.utc).isoformat()
-  first=oldg.get("first_snapshot") or {"captured_at":now,"is_pregame":state=="pre","odds":o,"away":a,"home":h}
+  model=projection(a,h)
+  first=oldg.get("first_snapshot") or {"captured_at":now,"is_pregame":state=="pre","odds":o,"model_projection":model,"away":a,"home":h}
   snaps=oldg.get("snapshots",[])
-  if not snaps or snaps[-1].get("status")!=state or snaps[-1].get("odds")!=o:snaps.append({"captured_at":now,"status":state,"odds":o})
-  games.append({"id":eid,"date":e.get("date"),"name":e.get("name"),"short_name":e.get("shortName"),"season":(e.get("season") or {}).get("year"),"venue":(c.get("venue") or {}).get("fullName"),"status":{"state":state,"name":typ.get("name"),"detail":typ.get("shortDetail") or typ.get("detail")},"away":a,"home":h,"odds":o,"first_snapshot":first,"snapshots":snaps[-100:],"updated_at":now})
+  if not snaps or snaps[-1].get("status")!=state or snaps[-1].get("odds")!=o:snaps.append({"captured_at":now,"status":state,"odds":o,"model_projection":model})
+  games.append({"id":eid,"date":e.get("date"),"name":e.get("name"),"short_name":e.get("shortName"),"season":(e.get("season") or {}).get("year"),"venue":(c.get("venue") or {}).get("fullName"),"status":{"state":state,"name":typ.get("name"),"detail":typ.get("shortDetail") or typ.get("detail")},"away":a,"home":h,"odds":o,"model_projection":model,"has_qualifying_pick":oldg.get("has_qualifying_pick",False),"first_snapshot":first,"snapshots":snaps[-100:],"updated_at":now})
  ids={g["id"] for g in games};games.extend(g for k,g in prior.items() if k not in ids);games.sort(key=lambda g:(g.get("date") or "",g.get("id") or ""))
  out={"source":"ESPN scoreboard + ESPN odds API (DraftKings only)","updated_at":datetime.now(ET).isoformat(),"date_window":dates,"game_count":len(games),"games":games}
  tmp=OUT+".tmp"
