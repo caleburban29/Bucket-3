@@ -5,6 +5,7 @@ name: Refresh ESPN Game Board
   push:
     paths:
       - 'scripts/refresh_games.py'
+      - 'app.js'
       - '.github/workflows/refresh-games.yml'
   schedule:
     - cron: '*/30 * * * *'
