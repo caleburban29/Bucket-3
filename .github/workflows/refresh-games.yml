@@ -2,6 +2,10 @@ name: Refresh ESPN Game Board
 
 'on':
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/refresh_games.py'
+      - '.github/workflows/refresh-games.yml'
   schedule:
     - cron: '*/30 * * * *'
 
