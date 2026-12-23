@@ -93,10 +93,11 @@ let bbGames=[];
 const bbNorm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function bbRating(name){let n=bbNorm(name);return teams.find(t=>bbNorm(t.team)===n)||teams.find(t=>n.includes(bbNorm(t.team))||bbNorm(t.team).includes(n));}
 function bbProj(g){if(g.model_projection)return {away:g.model_projection.away_points,home:g.model_projection.home_points,total:g.model_projection.projected_total};let a=bbRating(g.away?.name),h=bbRating(g.home?.name);if(!a||!h)return null;let p=(Number(a.adj_t)+Number(h.adj_t))/2,x=((Number(a.adj_o)+Number(h.adj_d))/2)*p/100,y=((Number(h.adj_o)+Number(a.adj_d))/2)*p/100;return {away:x,home:y,total:x+y};}
-function bbDate(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');}
+function bbDate(d=new Date()){let p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Indiana/Indianapolis',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d),v=Object.fromEntries(p.map(x=>[x.type,x.value]));return `${v.year}-${v.month}-${v.day}`;}
+function bbLocalDate(s){if(!s)return '';let d=new Date(s);return isNaN(d)?String(s).slice(0,10):bbDate(d);}
 function bbTime(s){if(!s)return 'TBD';let d=new Date(s);return isNaN(d)?'TBD':new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',hour:'numeric',minute:'2-digit'}).format(d);}
 function bbRender(){
- let date=document.getElementById('boardDate').value,list=bbGames.filter(g=>(g.date||'').slice(0,10)===date).sort((a,b)=>(a.date||'').localeCompare(b.date||'')),host=document.getElementById('dailyGames');
+ let date=document.getElementById('boardDate').value,list=bbGames.filter(g=>bbLocalDate(g.date)===date).sort((a,b)=>(a.date||'').localeCompare(b.date||'')),host=document.getElementById('dailyGames');
  document.getElementById('gamesStatus').textContent=list.length+' games listed · '+date;
  document.getElementById('oddsStatus').textContent='DraftKings lines available for '+list.filter(g=>g.odds?.available).length+' of '+list.length;
  if(!list.length){host.innerHTML='<div class="empty-state board-empty"><b>NO ESPN GAMES FOUND FOR THIS DATE</b><p>Choose another date or wait for the next refresh.</p></div>';return;}
@@ -106,7 +107,7 @@ function bbRender(){
 function bbDatabase(){
  let q=document.getElementById('gameSearch').value.toLowerCase(),list=bbGames.filter(g=>((g.away?.name||'')+' '+(g.home?.name||'')).toLowerCase().includes(q)).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
  document.getElementById('databaseCount').textContent=list.length+' games shown · '+bbGames.length+' total archived';
- document.getElementById('gamesDatabaseBody').innerHTML=list.slice(0,500).map(g=>{let p=bbProj(g),o=g.odds||{},s=g.status?.state||'pre';return '<tr><td>'+esc((g.date||'').slice(0,10))+'</td><td class="team-name">'+esc(g.away?.name)+'</td><td class="team-name">'+esc(g.home?.name)+'</td><td>'+esc(bbTime(g.date))+'</td><td>'+(s==='post'?'Final':s==='in'?'Live':'Scheduled')+'</td><td>'+(o.available?esc(o.spread_details||o.home_spread):'—')+'</td><td>'+(o.available&&o.total!=null?esc(o.total):'—')+'</td><td>'+(p?p.total.toFixed(1):'—')+'</td><td>'+(s==='post'?esc((g.away?.score??'—')+' – '+(g.home?.score??'—')):'—')+'</td></tr>';}).join('')||'<tr><td colspan="9" class="muted-cell">No games match your search.</td></tr>';
+ document.getElementById('gamesDatabaseBody').innerHTML=list.slice(0,500).map(g=>{let p=bbProj(g),o=g.odds||{},s=g.status?.state||'pre';return '<tr><td>'+esc(bbLocalDate(g.date))+'</td><td class="team-name">'+esc(g.away?.name)+'</td><td class="team-name">'+esc(g.home?.name)+'</td><td>'+esc(bbTime(g.date))+'</td><td>'+(s==='post'?'Final':s==='in'?'Live':'Scheduled')+'</td><td>'+(o.available?esc(o.spread_details||o.home_spread):'—')+'</td><td>'+(o.available&&o.total!=null?esc(o.total):'—')+'</td><td>'+(p?p.total.toFixed(1):'—')+'</td><td>'+(s==='post'?esc((g.away?.score??'—')+' – '+(g.home?.score??'—')):'—')+'</td></tr>';}).join('')||'<tr><td colspan="9" class="muted-cell">No games match your search.</td></tr>';
 }
 async function bbLoad(){
  try{let r=await fetch('data/games.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('missing');let j=await r.json();bbGames=Array.isArray(j.games)?j.games:[];document.getElementById('gamesStatus').textContent='ESPN feed updated '+(j.updated_at||'recently');}
