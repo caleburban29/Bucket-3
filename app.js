@@ -59,7 +59,7 @@ function project(){
   const m=bbModel(a,b),spreadEdge=Number.isFinite(marketSpread)?m.margin+marketSpread:null,totalEdge=Number.isFinite(marketTotal)?m.total-marketTotal:null;
   const winProb=1/(1+Math.exp(-m.margin/11));
   const moneyline=winProb>=.5? a.team+' '+(winProb*100).toFixed(1)+'%':b.team+' '+((1-winProb)*100).toFixed(1)+'%';
-  out.innerHTML='<div class="projection-grid"><div class="projection-box"><span>PROJECTED SCORE</span><strong>'+fmt(m.ptsA,0)+'–'+fmt(m.ptsB,0)+'</strong><small>'+esc(a.team)+' vs '+esc(b.team)+'</small></div><div class="projection-box"><span>PROJECTED TOTAL</span><strong>'+fmt(m.total)+'</strong><small>'+(totalEdge===null?'Enter market total for edge':'Total edge: '+(totalEdge>0?'+':'')+fmt(totalEdge))+'</small></div><div class="projection-box"><span>PROJECTED MARGIN</span><strong>'+(m.margin>0?'+':'')+fmt(m.margin)+'</strong><small>'+esc(a.team)+' margin</small></div><div class="projection-box"><span>SPREAD EDGE</span><strong class="'+(spreadEdge===null?'':spreadEdge>0?'edge-positive':'edge-negative')+'">'+(spreadEdge===null?'—':(spreadEdge>0?'+':'')+fmt(spreadEdge))+'</strong><small>'+(spreadEdge===null?'Enter Team 1 market spread':spreadEdge>0?'Model favors Team 1':'Model favors Team 2')+'</small></div><div class="projection-box"><span>MONEYLINE LEAN</span><strong>'+esc(moneyline)+'</strong><small>Approx. win probability; not calibrated</small></div><div class="projection-box"><span>PACE ESTIMATE</span><strong>'+fmt(m.tempo)+'</strong><small>Average adjusted tempo</small></div><div class="projection-summary"><b>FIVE-CATEGORY MATCHUP</b><br>'+(m.complete?esc(a.team)+' '+fmt(m.ratingA)+' · '+esc(b.team)+' '+fmt(m.ratingB):'Category rating incomplete — required team data unavailable.')+'<br><small>Each category contributes 20%. Percentile-based matchup ratings are descriptive, not calibrated win probabilities.</small></div><div class="category-analysis-full">'+bbRatingMarkup(m,a,b)+'</div></div>';
+  out.innerHTML='<div class="projection-grid"><div class="projection-box"><span>PROJECTED SCORE</span><strong>'+fmt(m.ptsA,0)+'–'+fmt(m.ptsB,0)+'</strong><small>'+esc(a.team)+' vs '+esc(b.team)+'</small></div><div class="projection-box"><span>PROJECTED TOTAL</span><strong>'+fmt(m.total)+'</strong><small>'+(totalEdge===null?'Enter market total for edge':'Total edge: '+(totalEdge>0?'+':'')+fmt(totalEdge))+'</small></div><div class="projection-box"><span>PROJECTED MARGIN</span><strong>'+(m.margin>0?'+':'')+fmt(m.margin)+'</strong><small>'+esc(a.team)+' margin</small></div><div class="projection-box"><span>SPREAD EDGE</span><strong class="'+(spreadEdge===null?'':spreadEdge>0?'edge-positive':'edge-negative')+'">'+(spreadEdge===null?'—':(spreadEdge>0?'+':'')+fmt(spreadEdge))+'</strong><small>'+(spreadEdge===null?'Enter Team 1 market spread':spreadEdge>0?'Model favors Team 1':'Model favors Team 2')+'</small></div><div class="projection-box"><span>MONEYLINE LEAN</span><strong>'+esc(moneyline)+'</strong><small>Approx. win probability; not calibrated</small></div><div class="projection-box"><span>PACE ESTIMATE</span><strong>'+fmt(m.tempo)+'</strong><small>Average adjusted tempo</small></div><div class="projection-summary"><b>FIVE-CATEGORY MATCHUP</b><br>'+'Each category shows the raw Torvik value for each team; category winner reflects the correct statistical direction.'</div><div class="category-analysis-full">'+bbRatingMarkup(m,a,b)+'</div></div>';
 }
 function renderPicks(){
   const body=document.getElementById('picksBody');
@@ -87,55 +87,29 @@ let bbGames=[];
 const bbNorm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function bbRating(name){let n=bbNorm(name);return teams.find(t=>bbNorm(t.team)===n)||teams.find(t=>n.includes(bbNorm(t.team))||bbNorm(t.team).includes(n));}
 
-let bbPercentiles = new Map();
-function bbBuildPercentiles(){
-  bbPercentiles = new Map();
-  const fields = ['adj_o','adj_d','orb_pct','drb_pct','tov_pct','tov_pct_def','ftr','ftr_def'];
-  for(const field of fields){
-    const values = teams.filter(t=>t[field]!==null&&t[field]!==undefined&&Number.isFinite(Number(t[field]))).slice().sort((a,b)=>Number(a[field])-Number(b[field]));
-    const ranks = new Map();
-    for(let i=0;i<values.length;){
-      let j=i+1; while(j<values.length&&Number(values[j][field])===Number(values[i][field]))j++;
-      const pct=values.length<=1?50:((i+j-1)/2)/(values.length-1)*100;
-      for(let k=i;k<j;k++)ranks.set(values[k],pct);
-      i=j;
-    }
-    for(const t of teams){
-      if(!bbPercentiles.has(t))bbPercentiles.set(t,{});
-      bbPercentiles.get(t)[field]=ranks.has(t)?ranks.get(t):null;
-    }
-  }
-}
-function bbPct(team,field,higherIsBetter=true){
-  const v=bbPercentiles.get(team)?.[field];
-  return v==null?null:(higherIsBetter?v:100-v);
-}
-function bbMean(values){
-  return values.every(v=>v!==null&&Number.isFinite(v))?values.reduce((a,b)=>a+b,0)/values.length:null;
-}
 function bbModel(a,b){
   if(!a||!b)return null;
   const categories=[
-    {key:'offense',label:'Offensive efficiency',detail:'Adjusted offensive efficiency · higher is better',a:bbPct(a,'adj_o'),b:bbPct(b,'adj_o')},
-    {key:'defense',label:'Defensive efficiency',detail:'Adjusted defensive efficiency · lower points allowed per 100 is better',a:bbPct(a,'adj_d',false),b:bbPct(b,'adj_d',false)},
-    {key:'orb',label:'Offensive rebounding',detail:'Own OR% combined with opponent DR% · stronger offensive rebounding and weaker opponent defensive rebounding rate better',a:bbMean([bbPct(a,'orb_pct'),bbPct(b,'drb_pct',false)]),b:bbMean([bbPct(b,'orb_pct'),bbPct(a,'drb_pct',false)])},
-    {key:'turnovers',label:'Turnover matchup',detail:'Own turnover rate and opponent turnover-forcing rate · lower rates are better for the offense',a:bbMean([bbPct(a,'tov_pct',false),bbPct(b,'tov_pct_def',false)]),b:bbMean([bbPct(b,'tov_pct',false),bbPct(a,'tov_pct_def',false)])},
-    {key:'ftr',label:'Free-throw rate',detail:'Own free-throw rate combined with opponent FTR allowed · higher own rate and lower opponent allowed rate better',a:bbMean([bbPct(a,'ftr'),bbPct(b,'ftr_def',false)]),b:bbMean([bbPct(b,'ftr'),bbPct(a,'ftr_def',false)])}
+    {key:'offense',label:'Adjusted offensive efficiency',detail:'AdjO · points scored per 100 possessions · higher is better',field:'adj_o',suffix:'',higher:true,a:Number(a.adj_o),b:Number(b.adj_o)},
+    {key:'defense',label:'Adjusted defensive efficiency',detail:'AdjD · points allowed per 100 possessions · lower is better',field:'adj_d',suffix:'',higher:false,a:Number(a.adj_d),b:Number(b.adj_d)},
+    {key:'orb',label:'Offensive rebounding',detail:'ORB% · percentage of available offensive rebounds secured · higher is better',field:'orb_pct',suffix:'%',higher:true,a:Number(a.orb_pct),b:Number(b.orb_pct)},
+    {key:'turnovers',label:'Turnover rate',detail:'TO% · percentage of possessions ending in a turnover · lower is better',field:'tov_pct',suffix:'%',higher:false,a:Number(a.tov_pct),b:Number(b.tov_pct)},
+    {key:'ftr',label:'Free-throw rate',detail:'FTR · free-throw attempts relative to field-goal attempts · higher is better',field:'ftr',suffix:'%',higher:true,a:Number(a.ftr),b:Number(b.ftr)}
   ];
-  categories.forEach(x=>x.winner=x.a==null||x.b==null?'N/A':Math.abs(x.a-x.b)<0.01?'EVEN':x.a>x.b?a.team:b.team);
-  const complete=categories.every(x=>x.a!==null&&x.b!==null);
-  const ratingA=complete?categories.reduce((s,x)=>s+x.a,0)/5:null;
-  const ratingB=complete?categories.reduce((s,x)=>s+x.b,0)/5:null;
+  categories.forEach(x=>{
+    const valid=Number.isFinite(x.a)&&Number.isFinite(x.b);
+    x.winner=!valid?'N/A':Math.abs(x.a-x.b)<0.0001?'EVEN':((x.higher?x.a>x.b:x.a<x.b)?a.team:b.team);
+  });
   const tempo=(Number(a.adj_t)+Number(b.adj_t))/2;
   const ptsA=((Number(a.adj_o)+Number(b.adj_d))/2)*tempo/100;
   const ptsB=((Number(b.adj_o)+Number(a.adj_d))/2)*tempo/100;
-  return {categories,complete,ratingA,ratingB,tempo,ptsA,ptsB,total:ptsA+ptsB,margin:ptsA-ptsB};
+  return {categories,tempo,ptsA,ptsB,total:ptsA+ptsB,margin:ptsA-ptsB};
 }
 function bbRatingMarkup(model,a,b){
   if(!model)return '<div class="model-unavailable">Team ratings unavailable for this matchup.</div>';
-  const score=(v)=>v==null?'—':v.toFixed(1);
-  const rows=model.categories.map(x=>'<div class="category-row"><div class="category-name"><b>'+esc(x.label)+'</b><small>'+esc(x.detail)+'</small></div><div class="category-team-score"><span>'+score(x.a)+'</span><span>'+score(x.b)+'</span></div><div class="category-winner '+(x.winner===a.team?'winner-a':x.winner===b.team?'winner-b':'')+'">'+(x.winner==='EVEN'?'EVEN':x.winner==='N/A'?'N/A':esc(x.winner))+'</div></div>').join('');
-  return '<div class="category-model"><div class="category-model-head"><span>'+esc(a.team)+'</span><span>CATEGORY RATINGS · 20% EACH</span><span>'+esc(b.team)+'</span></div>'+rows+'<div class="category-model-total"><b>OVERALL MATCHUP RATING</b><strong>'+(model.complete?score(model.ratingA)+' / '+score(model.ratingB):'INCOMPLETE DATA')+'</strong><small>'+(model.complete?'Equal-weight average of all five category ratings.':'One or more required Torvik statistics are unavailable.')+'</small></div></div>';
+  const score=(v,suffix='')=>Number.isFinite(v)?v.toFixed(1)+suffix:'—';
+  const rows=model.categories.map(x=>'<div class="category-row"><div class="category-name"><b>'+esc(x.label)+'</b><small>'+esc(x.detail)+'</small></div><div class="category-team-score"><span>'+score(x.a,x.suffix)+'</span><span>'+score(x.b,x.suffix)+'</span></div><div class="category-winner '+(x.winner===a.team?'winner-a':x.winner===b.team?'winner-b':'')+'">'+(x.winner==='EVEN'?'EVEN':x.winner==='N/A'?'N/A':esc(x.winner))+'</div></div>').join('');
+  return '<div class="category-model"><div class="category-model-head"><span>'+esc(a.team)+'</span><span>TORVIK TEAM VALUES</span><span>'+esc(b.team)+'</span></div>'+rows+'</div>';
 }
 function bbProj(g){let a=bbRating(g.away?.name),h=bbRating(g.home?.name);if(!a||!h)return null;let m=bbModel(a,h);return {away:m.ptsA,home:m.ptsB,total:m.total,model:m,teamA:a,teamB:h};}
 function bbDate(d=new Date()){let p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Indiana/Indianapolis',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(d),v=Object.fromEntries(p.map(x=>[x.type,x.value]));return `${v.year}-${v.month}-${v.day}`;}
