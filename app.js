@@ -92,7 +92,7 @@ loadData();
 let bbGames=[];
 const bbNorm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function bbRating(name){let n=bbNorm(name);return teams.find(t=>bbNorm(t.team)===n)||teams.find(t=>n.includes(bbNorm(t.team))||bbNorm(t.team).includes(n));}
-function bbProj(g){let a=bbRating(g.away?.name),h=bbRating(g.home?.name);if(!a||!h)return null;let p=(Number(a.adj_t)+Number(h.adj_t))/2,x=((Number(a.adj_o)+Number(h.adj_d))/2)*p/100,y=((Number(h.adj_o)+Number(a.adj_d))/2)*p/100;return {away:x,home:y,total:x+y};}
+function bbProj(g){if(g.model_projection)return {away:g.model_projection.away_points,home:g.model_projection.home_points,total:g.model_projection.projected_total};let a=bbRating(g.away?.name),h=bbRating(g.home?.name);if(!a||!h)return null;let p=(Number(a.adj_t)+Number(h.adj_t))/2,x=((Number(a.adj_o)+Number(h.adj_d))/2)*p/100,y=((Number(h.adj_o)+Number(a.adj_d))/2)*p/100;return {away:x,home:y,total:x+y};}
 function bbDate(d=new Date()){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');}
 function bbTime(s){if(!s)return 'TBD';let d=new Date(s);return isNaN(d)?'TBD':new Intl.DateTimeFormat('en-US',{timeZone:'America/Indiana/Indianapolis',hour:'numeric',minute:'2-digit'}).format(d);}
 function bbRender(){
